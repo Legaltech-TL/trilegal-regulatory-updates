@@ -1,3 +1,20 @@
 [
-
+  {
+    "id":"4eeb6914235a892f",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0582",
+    "date":"November 30, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0582",
+    "category":"Latest Security Alert",
+    "content":"",
+    "scraped_at":"2026-11-30 15:25:19"
+  },
+  {
+    "id":"c9bb4c97b087920d",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0581",
+    "date":"November 30, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0581",
+    "category":"Latest Security Alert",
+    "content":"",
+    "scraped_at":"2026-11-30 15:25:19"
+  }
 ]
