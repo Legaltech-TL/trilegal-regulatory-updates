@@ -21627,3 +21627,102 @@ New Delhi - 110 003
 India",2026-11-27 13:51:11
 4eeb6914235a892f,CERT-In Vulnerability Note  CIVN-2026-0582,"November 30, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0582,Latest Security Alert,,2026-11-30 15:25:19
 c9bb4c97b087920d,CERT-In Vulnerability Note  CIVN-2026-0581,"November 30, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0581,Latest Security Alert,,2026-11-30 15:25:19
+35911af01f4f03da,CERT-In Vulnerability Note  CIVN-2026-0586,"December 01, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0586,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0586
+Vulnerability in ASUS Armoury Crate
+Original Issue Date:December  01, 2026
+Severity Rating: HIGH
+Software Affected
+ASUS Armoury Crate versions prior to v6.7.3
+Overview
+A vulnerability has been reported in ASUS Armoury Crate which could allow a local attacker to gain elevated privileges on the targeted system.
+Target Audience:
+All organizations, system administrators, and users utilizing the affected ASUS products.
+Risk Assessment:
+High risk of privilege escalation.
+Impact Assessment:
+Potential for elevate privileges on the targeted system.
+Description
+ASUS is a multinational computer hardware and electronics manufacturer that provides system management software, hardware configuration utilities, and enterprise IT management solutions.
+A vulnerability has been reported in ASUS Armoury Crate due to an untrusted search path. An attacker could exploit this vulnerability by leveraging user-controlled environment settings inherited by an elevated process.
+Successful exploitation of this vulnerability could allow an attacker to gain elevated privileges on the targeted system.
+Solution
+Apply appropriate updates as mentioned in the ASUS Advisory:
+https://www.asus.com/security-advisory#bulletins
+Vendor Information
+ASUS
+https://www.asus.com/security-advisory#bulletins
+References
+https://www.asus.com/security-advisory#bulletins
+CVE Name
+CVE-2026-112115
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-01 22:36:21
+3295c7b523ac1cf7,CERT-In Vulnerability Note  CIVN-2026-0585,"December 01, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0585,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0585
+Multiple vulnerabilities in GeoServer and GeoTools
+Original Issue Date:December  01, 2026
+Severity Rating: HIGH
+Software Affected
+The following versions of GeoServer and GeoTools are affected:
+GeoServer
+versions prior to 2.27.7
+versions 2.28.0 to 2.28.5
+versions 3.0.0 to 3.0.1
+Geotools
+versions prior to 33.7
+versions 34.0 to 34.5
+versions 35.0 to 35.1
+Overview
+Multiple vulnerabilities have been reported in OSGeo GeoServer and GeoTools products which could allow a remote unauthenticated attacker to bypass security restrictions, access sensitive information and potentially execute arbitrary code on the affected system.
+Target Audience:
+All organizations and Individuals using affected versions of GeoServer and GeoTools products.
+Risk Assessment:
+High risk of unauthorized access, bypassing security controls, and information disclosure.
+Impact Assessment:
+Potential for remote code execution, server-side request forgery, and unauthorized access to restricted files.
+Description
+GeoServer is an open-source geospatial server, which enables users to share and edit geospatial data through web-based services. GeoTools is an open-source Java library that provides APIs and components for developing applications that process, manipulate, analyze and manage geospatial data.
+Multiple vulnerabilities exist in GeoServer and GeoTools due to weaknesses in XML input handling, authorization enforcement and related security mechanisms. A remote unauthenticated attacker could exploit these vulnerabilities by sending a specially crafted request to a vulnerable GeoServer instance.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, bypass security restrictions, perform server-side request forgery (SSRF), and access restricted files or directories on the targeted system.
+Note: These vulnerabilities
+CVE-2026-120705
+and
+CVE-2026-129243
+are being actively exploited in the wild. Users are advised to apply patches immediately.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj
+https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47
+Vendor Information
+GeoServer
+https://geoserver.org/
+References
+https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj
+https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47
+CVE Name
+CVE-2026-120705
+CVE-2026-129243
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-01 22:36:21
+0274f816a93fbae7,CERT-In Vulnerability Note  CIVN-2026-0584,"December 01, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0584,Latest Security Alert,,2026-12-01 22:36:21
