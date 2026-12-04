@@ -21726,3 +21726,465 @@ Electronics Niketan
 New Delhi - 110 003
 India",2026-12-01 22:36:21
 0274f816a93fbae7,CERT-In Vulnerability Note  CIVN-2026-0584,"December 01, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0584,Latest Security Alert,,2026-12-01 22:36:21
+61e3a579ac122bd5,CERT-In Vulnerability Note  CIVN-2026-0589,"December 04, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0589,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0589
+Multiple Vulnerabilities in Adobe Products
+Original Issue Date:December  04, 2026
+Severity Rating: CRITICAL
+Software Affected
+Adobe Campaign Classic 7.4.4 build 9403 and earlier (Windows, Linux)
+Adobe Campaign Classic 7.4.5 build 9420 and earlier (Windows, Linux)
+Adobe InDesign 21.5 and earlier (Windows, macOS)
+Adobe InDesign 20.5.5 and earlier (Windows, macOS)
+Adobe Experience Manager (AEM) Cloud Service (CS) versions 2026.10.29251 and earlier
+Adobe Experience Manager (AEM) 6.5 Service Pack 26 and earlier
+Adobe Experience Manager (AEM) 6.5 LTS Service Pack 3 and earlier
+Overview
+Multiple vulnerabilities have been reported in Adobe products which could allow a remote attacker to execute arbitrary code, elevate privileges, bypass security restrictions, or cause denial of service conditions on the targeted system.
+Target Audience:
+Individuals and organizations using affected Adobe products.
+Risk Assessment:
+High risk of arbitrary code execution, privilege escalation, and denial-of-service conditions.
+Impact Assessment:
+Potential for complete system compromise, unauthorized access, and service disruption.
+Description
+Adobe provides a range of software products for digital content creation, 3D designs and content creation, graphic design, user experience design, content authenticity, and marketing campaign management.
+Multiple vulnerabilities exist in Adobe products due to improper input validation, access control weakness and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, bypass security restrictions, or cause denial of service conditions on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://www.adobe.com/trust/security/products/campaign/apsb26-194.html
+https://www.adobe.com/trust/security/products/indesign/apsb26-126.html
+https://www.adobe.com/trust/security/products/experience-manager/apsb26-104.html
+Vendor Information
+Adobe
+https://www.adobe.com/trust/security.html/
+References
+https://www.adobe.com/trust/security/products/campaign/apsb26-194.html
+https://www.adobe.com/trust/security/products/indesign/apsb26-126.html
+https://www.adobe.com/trust/security/products/experience-manager/apsb26-104.html
+CVE Name
+CVE-2026-125676
+CVE-2026-125675
+CVE-2026-123987
+CVE-2026-123986
+CVE-2026-123723
+CVE-2026-123722
+CVE-2026-123342
+CVE-2026-125717
+CVE-2026-123721
+CVE-2026-125716
+CVE-2026-125718
+CVE-2026-125723
+CVE-2026-121296
+CVE-2026-123266
+CVE-2026-132877
+CVE-2026-123253
+CVE-2026-121357
+CVE-2026-119579
+CVE-2026-123256
+CVE-2026-121916
+CVE-2026-123252
+CVE-2026-123264
+CVE-2026-123251
+CVE-2026-123250
+CVE-2026-123249
+CVE-2026-123248
+CVE-2026-123246
+CVE-2026-123244
+CVE-2026-123243
+CVE-2026-123242
+CVE-2026-123241
+CVE-2026-123240
+CVE-2026-123237
+CVE-2026-123236
+CVE-2026-75688
+CVE-2026-75673
+CVE-2026-123233
+CVE-2026-75664
+CVE-2026-75662
+CVE-2026-123231
+CVE-2026-123230
+CVE-2026-123229
+CVE-2026-123228
+CVE-2026-123227
+CVE-2026-75654
+CVE-2026-123226
+CVE-2026-75653
+CVE-2026-123225
+CVE-2026-123223
+CVE-2026-123221
+CVE-2026-123220
+CVE-2026-75648
+CVE-2026-123219
+CVE-2026-122502
+CVE-2026-122500
+CVE-2026-122472
+CVE-2026-122467
+CVE-2026-75641
+CVE-2026-122463
+CVE-2026-122455
+CVE-2026-122450
+CVE-2026-122445
+CVE-2026-122443
+CVE-2026-71355
+CVE-2026-48403
+CVE-2026-75630
+CVE-2026-75630
+CVE-2026-122407
+CVE-2026-122405
+CVE-2026-122398
+CVE-2026-122396
+CVE-2026-122393
+CVE-2026-122385
+CVE-2026-48401
+CVE-2026-121358
+CVE-2026-122367
+CVE-2026-122368
+CVE-2026-122364
+CVE-2026-122361
+CVE-2026-122358
+CVE-2026-122352
+CVE-2026-122349
+CVE-2026-122105
+CVE-2026-122105
+CVE-2026-121924
+CVE-2026-121922
+CVE-2026-121921
+CVE-2026-121920
+CVE-2026-121919
+CVE-2026-121917
+CVE-2026-121915
+CVE-2026-121914
+CVE-2026-121366
+CVE-2026-121364
+CVE-2026-121363
+CVE-2026-121359
+CVE-2026-119021
+CVE-2026-119019
+CVE-2026-119018
+CVE-2026-123245
+CVE-2026-123255
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-04 16:25:40
+6a5fc50c0b526b37,CERT-In Vulnerability Note  CIVN-2026-0588,"December 04, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0588,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0588
+Multiple Vulnerabilities in OpenSSL
+Original Issue Date:December  04, 2026
+Severity Rating: HIGH
+Software Affected
+OpenSSL 4.1.0 versions prior to 4.1.1
+OpenSSL 4.0.0 versions prior to 4.0.4
+Overview
+Multiple vulnerabilities have been reported in OpenSSL which could allow a attacker to impersonate a server, cause memory corruption, or cause denial of service (DoS) conditions on the targeted system.
+Target Audience:
+All end-user organizations and individuals using OpenSSL.
+Risk Assessment:
+Medium risk of bypass of security restrictions, spoofing, and denial of service (DoS) conditions.
+Impact Assessment:
+Potential for spoofing, and service disruption.
+Description
+OpenSSL is a free and open-source software for general-purpose cryptography and secure communication.
+These vulnerabilities exist in OpenSSL due to improper certificate validation, resource exhaustion, and memory corruption issues. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system, such as a malicious DER object or repeated ClientHello messages.
+Successful exploitation of these vulnerabilities could allow a attacker to impersonate a server the client connects to impersonate a server, cause memory corruption, or cause denial of service (DoS) conditions on the targeted system.
+Solution
+Apply the security updates released by the vendor:
+https://openssl-library.org/news/vulnerabilities/index.html#CVE-2026-120665
+https://openssl-library.org/news/vulnerabilities/index.html#CVE-2026-120667
+https://openssl-library.org/news/vulnerabilities/index.html#CVE-2026-123780
+Vendor Information
+OpenSSL
+https://openssl-library.org/news/vulnerabilities/index.html
+References
+OpenSSL
+https://openssl-library.org/news/vulnerabilities/index.html#CVE-2026-120665
+https://openssl-library.org/news/vulnerabilities/index.html#CVE-2026-120667
+https://openssl-library.org/news/vulnerabilities/index.html#CVE-2026-123780
+CVE Name
+CVE-2026-120665
+CVE-2026-120667
+CVE-2026-123780
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-04 16:25:40
+474b7a18b4ddbb23,CERT-In Vulnerability Note  CIVN-2026-0587,"December 04, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0587,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0587
+Multiple Vulnerabilities in GitLab Products
+Original Issue Date:December  04, 2026
+Severity Rating: HIGH
+Software Affected
+GitLab Community Edition (CE) and Enterprise Edition (EE): Versions prior to 19.6.2, 19.5.9 and 19.4.11
+Overview
+Multiple vulnerabilities have been reported in GitLab CE and EE that could allow an attacker to obtain authenticated session information, disclose sensitive data, bypass authorization controls, perform server-side request forgery (SSRF), execute unauthorized actions or cause denial of service (DoS) on the targeted system.
+Target Audience:
+All organizations and individuals using GitLab CE and EE products.
+Risk Assessment:
+High risk of unauthorized access, sensitive information disclosure, authorization bypass and service disruption.
+Impact Assessment:
+Successful exploitation could compromise the confidentiality, integrity and availability of affected systems.
+Description
+GitLab is a DevSecOps platform used for source code management, version control, CI/CD and software development collaboration.
+These vulnerabilities exist in GitLab CE and EE due to improper session handling, insufficient input validation, improper authorization checks, weak hash functions, inefficient regular expression processing, inadequate URL validation improper input sanitization and unrestricted resource allocation affecting various GitLab components and bundled dependencies.
+Successful exploitation could allow an attacker to steal authenticated session cookies, access sensitive information, bypass authorization controls, manipulate merge request approvals, access internal network resources through SSRF, perform unauthorized actions or cause denial of service (DoS) on the targeted system.
+Solution
+Apply appropriate security updates and mitigations as recommended by the vendor.
+https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/
+Vendor Information
+GitLab
+https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/
+References
+https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-2-released/
+CVE Name
+CVE-2026-119452
+CVE-2026-132156
+CVE-2026-132822
+CVE-2026-81336
+CVE-2026-131867
+CVE-2026-135221
+CVE-2026-17194
+CVE-2026-132102
+CVE-2026-16744
+CVE-2026-107633
+CVE-2026-132794
+CVE-2026-129982
+CVE-2026-135636
+CVE-2026-129975
+CVE-2026-105437
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-04 16:25:40
+c5d75130d7cb9061,CERT-In Advisory   CIAD-2026-0063,"December 04, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0063,Latest Security Alert,"CERT-In Advisory  
+                                                                      CIAD-2026-0063
+Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing
+Original Issue Date: December  04, 2026
+Severity Rating: Critical
+Description
+Recent advancements in Artificial Intelligence (AI) and quantum computing have significant implications for the security of existing 
+
+cryptographic systems. A joint statement issued by the Cybersecurity and Infrastructure Security Agency (CISA), USA and other international 
+
+cybersecurity agencies highlights emerging cryptographic risks and underscores the need for proactive measures to strengthen cryptographic 
+
+resilience and accelerate the transition to Post-Quantum Cryptography (PQC).
+Advancements in AI capabilities are increasingly demonstrating the potential to identify weaknesses in existing cryptographic systems. The 
+
+associated risk of Harvest Now, Decrypt Later (HNDL) attacks further underscores the urgency of transitioning to quantum-resistant 
+
+cryptographic algorithms (PQC), strengthening cryptographic resilience and fostering collaboration among government, industry and technology 
+
+providers to address emerging threats.
+The National Security Agency (NSA), USA has released an advisory outlining necessary steps that organizations can implement immediately. The 
+
+advisory identifies priority actions to accelerate PQC readiness. These include identifying cryptographic algorithms and their usage across 
+
+Information and Communication Technology (ICT) infrastructure, including Transport Layer Security (TLS), Internet Protocol Security (IPsec), 
+
+Secure Shell (SSH), Public Key Infrastructure (PKI), code signing and identity credentials; upgrading TLS services to version 1.3 and enabling 
+
+PQC capabilities wherever available; and establishing or upgrading Certificate Authorities (CAs) and roots of trust to support PQC. It further 
+
+recommends modernizing digital certificates, PKI, trust chains and code-signing mechanisms, upgrading software and firmware to enable PQC 
+
+capabilities, and implementing network segmentation and traffic monitoring for legacy systems that cannot be immediately upgraded.
+It may be noted that Indian Computer Emergency Response Team (CERT-In), in collaboration with SISA, published a white paper Transitioning to 
+
+Quantum Cyber Readiness in July 2025, outlining a roadmap for organizations to prepare for quantum-related cybersecurity threats. The white 
+
+paper emphasizes the need for comprehensive cryptographic asset inventory and risk assessment, preparation of a Quantum Bill of Materials 
+
+(QBOM), and evaluation of Harvest Now, Decrypt Later (HNDL) threats. It also recommends adopting crypto-agile architectures, implementing 
+
+hybrid cryptographic solutions and undertaking a phased transition to standardized Post-Quantum Cryptography (PQC) algorithms, accompanied by 
+
+interoperability and performance testing.
+Recommended Security Measures
+Organizations, particularly those operating Critical Information Infrastructure (CII) and handling sensitive information requiring 
+
+long-term confidentiality, are advised to:
+Maintain a comprehensive inventory of cryptographic assets, including algorithms, certificates, keys and protocols deployed across ICT 
+
+infrastructure.
+Identify and prioritize systems utilizing quantum-vulnerable public-key algorithms, such as Rivest-Shamir-Adleman (RSA), Diffie-Hellman and 
+
+Elliptic Curve Cryptography (ECC).
+Assess exposure to Harvest Now, Decrypt Later (HNDL) attacks, particularly concerning sensitive data requiring long-term protection.
+Formulate time-bound migration strategies for transitioning to standardized Post-Quantum Cryptography (PQC) algorithms, based on system 
+
+criticality and data sensitivity.
+Ensure cryptographic agility across applications, hardware, firmware, network devices and security solutions to facilitate future 
+
+cryptographic upgrades.
+Engage technology vendors and service providers to assess PQC readiness and incorporate quantum-resistant capabilities into procurement and 
+
+technology-upgradation plans.
+Undertake interoperability, performance and security testing of PQC and hybrid cryptographic implementations prior to large-scale 
+
+deployment.
+Establish continuous monitoring and periodic risk reassessment mechanisms to address evolving cryptographic vulnerabilities and 
+
+advancements in AI and quantum computing.
+Additional Measures for Website Operators, Hosting Providers and Certification Authorities
+Website operators, hosting providers and Certification Authorities are advised to:
+a.  Verify whether any certificate in the certificate chain of public-facing websites and Application Programming Interfaces (APIs) 
+
+uses an Elliptic Curve Digital Signature Algorithm (ECDSA) P-256 key.
+b.  Plan certificate issuance from alternative CA hierarchies, where Certification Authorities and hosting providers use ECDSA P-
+
+256 keys.
+c.  Migrate website and server keys away from ECDSA P-256.
+d.  Upgrade TLS servers, load balancers and content delivery networks to TLS 1.3 and enable the hybrid post-quantum key exchange 
+
+group X25519MLKEM768.
+e.  Enable P-384 for TLS key exchange as an interim measure, where hybrid post-quantum key exchange cannot yet be deployed.
+f.  Adopt automated certificate lifecycle management, such as the Automated Certificate Management Environment (ACME) protocol, so 
+
+that certificates can be replaced quickly when required.
+g.  Track the standardization and availability of Merkle Tree Certificates and plan post-quantum authentication accordingly. 
+
+Organizations operating private PKIs may test post-quantum authentication in TLS with supporting browsers.
+Enterprise PQC Migration Roadmap Recommendations
+Enterprises are advised to undertake PQC migration in the following four phases:
+i.
+Immediate:
+Foundations and Public-facing systems
+ii.
+Near term:
+Trust anchors
+iii.
+Mid term:
+Full PQC across core and partner systems
+iv.
+Long term:
+Remaining estate, including legacy and Operational Technology (OT)
+Prioritization of Assets
+Enterprises may prioritize assets for the above four phases of PQC migration as follows:
+Priority 1 - Public-facing, long-lived data (Immediate):
+Includes customer portals and mobile app back ends, public APIs and 
+
+gateways, Virtual Private Network (VPN) and remote access, and systems handling customer Personally Identifiable Information (PII), financial 
+
+records, Intellectual Property (IP) and other regulated data with long retention.
+Priority 2 - Trust anchors (Near term):
+Includes the internal PKI root and CA hierarchy, code signing in Continuous 
+
+Integration/Continuous Delivery (CI/CD), firmware signing for endpoints and devices, Hardware Security Modules (HSMs) and Key Management System 
+
+(KMS) root keys, and document e-signing.
+Priority 3 - Internal and partner back ends (Mid term):
+Includes service-to-service TLS/mutual Transport Layer Security (mTLS), 
+
+databases and key wrapping, Single Sign-On (SSO) and identity tokens (Security Assertion Markup Language (SAML), OpenID Connect 
+
+(OIDC)/JavaScript Object Notation (JSON) Web Token (JWT)), and Business-to-Business (B2B), payment and supplier integrations.
+Priority 4 - Low-risk and legacy (Long term):
+Includes short-lived data such as sessions and short-retention logs, along with 
+
+OT/Internet of Things (IoT) and systems that cannot be upgraded.
+Ranking within a priority level:
+Systems may be ranked by internet exposure, data sensitivity and secrecy lifespan, customer and 
+
+process impact, regulatory scope, and replacement difficulty. Systems due to be retired soon should be replaced rather than migrated.
+Suggested Algorithms for Migration
+Key establishment - ML-KEM-1024 (Module-Lattice-Based Key-Encapsulation Mechanism) (Federal Information Processing Standards (FIPS) 
+
+203):
+Recommended for VPN and remote access, service-to-service mTLS, partner links and Post-Quantum (PQ) gateways in front of legacy 
+
+systems, where both endpoints support it. For public-facing websites and APIs accessed through browsers, the hybrid group X25519MLKEM768, which 
+
+is supported by current browsers, should be enabled, with migration to ML-KEM-1024 as client support becomes available.
+Digital signatures - ML-DSA-87 (Module-Lattice-Based Digital Signature Algorithm) (FIPS 204):
+Recommended for the new internal 
+
+root and CAs, document e-signing, and SSO or identity tokens. For certificates and other large or structured data, standard ML-DSA-87 as 
+
+specified in FIPS 204 should be used rather than a separate pre-hash variant.
+Firmware and code signing - Leighton-Micali Signature (LMS) or eXtended Merkle Signature Scheme (XMSS) (National Institute of 
+
+Standards and Technology (NIST) Special Publication (SP) 800-208):
+All single-tree parameters are approved; LMS with SHA-256/192 (Secure 
+
+Hash Algorithm) is preferred.
+Symmetric encryption - AES-256 (Advanced Encryption Standard):
+Recommended for database encryption, key wrapping, KMS, and re-encryption of 
+
+archives and backups.
+Hashing - SHA-384 or SHA-512:
+Deterministic Random Bit Generators (DRBGs) and Key Derivation Functions (KDFs) should be built 
+
+from these hashes or from AES.
+During the transition, organizations are advised to run these algorithms in hybrid with classical algorithms.
+References
+CERT-In - Technical Guidelines on SBOM, QBOM & CBOM, AIBOM and HBOM (Version 2.0):
+https://www.cert-in.org.in/PDF/TechnicalGuidelines-on-SBOM,QBOM&CBOM,AIBOM_and_HBOM_ver2.0.pdf
+CERT-In and SISA - White paper Transitioning to Quantum Cyber Readiness (CIWP-2025-0002, July 2025):
+https://www.cert-in.org.in/Downloader?pageid=7&type=2&fileName=CIWP-2025-0002.pdf
+CISA - Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities (2 December 2026):
+https://www.cisa.gov/news-events/news/joint-statement-recent-advances-
+
+cryptographic-and-cybersecurity-capabilities
+NSA - NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems (press release, December 2026):
+https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-
+post-quantum-cryptography-to-protect-nation/
+NSA - Cybersecurity Advisory: Immediate Actions to Push Toward Post-Quantum:
+https://media.defense.gov/2026/Dec/01/2004039413/-1/-
+
+1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
+Google (Chrome Security Team) - Keeping HTTPS Connections Safe in Chrome (3 December 2026):
+https://blog.google/security/keeping-https-connections-safe-in-chrome/
+Mozilla - Accelerating our post-quantum transition (3 December 2026):
+https://blog.mozilla.org/en/mozilla/post-quantum-transition/
+Google Security Blog - A new path for Kyber on the web (September 2024):
+https://security.googleblog.com/2024/09/a-new-path-for-kyber-on-web.html
+IETF - Merkle Tree Certificates (Internet-Draft draft-ietf-plants-merkle-tree-certs):
+https://datatracker.ietf.org/doc/draft-ietf-plants-merkle-tree-certs/
+Google - Cultivating a robust and efficient quantum-safe HTTPS:
+https://blog.google/security/cultivating-a-robust-and-efficient-quantum-safe-https/
+NIST - FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (ML-KEM):
+https://csrc.nist.gov/pubs/fips/203/final
+NIST - FIPS 204: Module-Lattice-Based Digital Signature Standard (ML-DSA):
+https://csrc.nist.gov/pubs/fips/204/final
+NIST - SP 800-208: Recommendation for Stateful Hash-Based Signature Schemes (LMS, XMSS):
+https://csrc.nist.gov/pubs/sp/800/208/final
+NSA - Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ (Ver. 2.2, October 2026):
+https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-04 16:25:40
