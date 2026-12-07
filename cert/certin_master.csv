@@ -22188,3 +22188,67 @@ Electronics Niketan
 6, CGO Complex, Lodhi Road,
 New Delhi - 110 003
 India",2026-12-04 16:25:40
+fbb90ac3cb73af06,CERT-In Vulnerability Note  CIVN-2026-0593,"December 07, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0593,Latest Security Alert,,2026-12-07 15:17:54
+9c18890ede76164e,CERT-In Vulnerability Note  CIVN-2026-0592,"December 07, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0592,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0592
+Multiple Vulnerabilities in HPE Networking Central On-Premises (COP)
+Original Issue Date:December  07, 2026
+Severity Rating: CRITICAL
+Software Affected
+HPE Networking Central On-Premises (COP) prior to 2.5.8.13
+Overview
+Multiple vulnerabilities have been reported in HPE Networking Central On-Premises (COP) which could allow a remote attacker to execute arbitrary code, elevate privileges, obtain/disclose sensitive information, bypass security restrictions, cause memory corruption, cause denial of service (DoS) conditions, gain unauthorized access, manipulate application data, or compromise of affected systems on the targeted system.
+Target Audience:
+Individuals and organizations using HPE Networking Central On-Premises (COP).
+Risk Assessment:
+High risk of unauthorized access, system compromise, and denial of service.
+Impact Assessment:
+Potential for remote code execution, unauthorized access to sensitive information, and service disruption.
+Description
+HPE Networking Central On-Premises (COP) is a networking management software.
+These vulnerabilities exist in HPE Networking Central On-Premises (COP) due to hard-coded credentials, command injection, authentication bypass, insecure deserialization, path traversal, cross-site request forgery (CSRF), prototype pollution, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system or by persuading a victim to visit a specially crafted webpage.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain/disclose sensitive information, bypass security restrictions, cause memory corruption, cause denial of service (DoS) conditions, gain unauthorized access, manipulate application data, or compromise of affected systems on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US
+Vendor Information
+Hewlett Packard Enterprise
+https://networkingsupport.hpe.com
+References
+https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US
+CVE Name
+CVE-2026-137285
+CVE-2026-137286
+CVE-2026-137287
+CVE-2026-137288
+CVE-2026-137289
+CVE-2026-137290
+CVE-2026-137291
+CVE-2026-137292
+CVE-2026-137293
+CVE-2026-137294
+CVE-2026-137295
+CVE-2026-137296
+CVE-2026-137297
+CVE-2026-137298
+CVE-2026-137299
+CVE-2026-137300
+CVE-2026-137301
+CVE-2026-137302
+CVE-2026-137303
+CVE-2026-137304
+CVE-2026-95799
+For complete list of affected products, CVEs, workarounds and solutions, refer to the HPE security updates:
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-07 15:17:54
+bfe206f9a7bb60bf,CERT-In Vulnerability Note  CIVN-2026-0591,"December 07, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0591,Latest Security Alert,,2026-12-07 15:17:54

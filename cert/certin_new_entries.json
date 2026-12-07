@@ -1,3 +1,29 @@
 [
-
+  {
+    "id":"fbb90ac3cb73af06",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0593",
+    "date":"December 07, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0593",
+    "category":"Latest Security Alert",
+    "content":"",
+    "scraped_at":"2026-12-07 15:17:54"
+  },
+  {
+    "id":"9c18890ede76164e",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0592",
+    "date":"December 07, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0592",
+    "category":"Latest Security Alert",
+    "content":"CERT-In Vulnerability Note \n                                                                      CIVN-2026-0592\nMultiple Vulnerabilities in HPE Networking Central On-Premises (COP)\nOriginal Issue Date:December  07, 2026\nSeverity Rating: CRITICAL\nSoftware Affected\nHPE Networking Central On-Premises (COP) prior to 2.5.8.13\nOverview\nMultiple vulnerabilities have been reported in HPE Networking Central On-Premises (COP) which could allow a remote attacker to execute arbitrary code, elevate privileges, obtain\/disclose sensitive information, bypass security restrictions, cause memory corruption, cause denial of service (DoS) conditions, gain unauthorized access, manipulate application data, or compromise of affected systems on the targeted system.\nTarget Audience:\nIndividuals and organizations using HPE Networking Central On-Premises (COP).\nRisk Assessment:\nHigh risk of unauthorized access, system compromise, and denial of service.\nImpact Assessment:\nPotential for remote code execution, unauthorized access to sensitive information, and service disruption.\nDescription\nHPE Networking Central On-Premises (COP) is a networking management software.\nThese vulnerabilities exist in HPE Networking Central On-Premises (COP) due to hard-coded credentials, command injection, authentication bypass, insecure deserialization, path traversal, cross-site request forgery (CSRF), prototype pollution, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system or by persuading a victim to visit a specially crafted webpage.\nSuccessful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain\/disclose sensitive information, bypass security restrictions, cause memory corruption, cause denial of service (DoS) conditions, gain unauthorized access, manipulate application data, or compromise of affected systems on the targeted system.\nSolution\nApply appropriate updates as mentioned by the vendor:\nhttps:\/\/support.hpe.com\/hpesc\/public\/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US\nVendor Information\nHewlett Packard Enterprise\nhttps:\/\/networkingsupport.hpe.com\nReferences\nhttps:\/\/support.hpe.com\/hpesc\/public\/docDisplay?docId=hpesbnw05189en_us&docLocale=en_US\nCVE Name\nCVE-2026-137285\nCVE-2026-137286\nCVE-2026-137287\nCVE-2026-137288\nCVE-2026-137289\nCVE-2026-137290\nCVE-2026-137291\nCVE-2026-137292\nCVE-2026-137293\nCVE-2026-137294\nCVE-2026-137295\nCVE-2026-137296\nCVE-2026-137297\nCVE-2026-137298\nCVE-2026-137299\nCVE-2026-137300\nCVE-2026-137301\nCVE-2026-137302\nCVE-2026-137303\nCVE-2026-137304\nCVE-2026-95799\nFor complete list of affected products, CVEs, workarounds and solutions, refer to the HPE security updates:\nDisclaimer\nThe information provided herein is on \"as is\" basis, without warranty of any kind.\nContact Information\nEmail: info@cert-in.org.in  Phone: +91-11-22902657\nPostal address\nIndian Computer Emergency Response Team (CERT-In)\nMinistry of Electronics and Information Technology\nGovernment of India\nElectronics Niketan\n6, CGO Complex, Lodhi Road,\nNew Delhi - 110 003\nIndia",
+    "scraped_at":"2026-12-07 15:17:54"
+  },
+  {
+    "id":"bfe206f9a7bb60bf",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0591",
+    "date":"December 07, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0591",
+    "category":"Latest Security Alert",
+    "content":"",
+    "scraped_at":"2026-12-07 15:17:54"
+  }
 ]
