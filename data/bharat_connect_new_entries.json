@@ -1,24 +1,35 @@
 [
   {
-    "id": "e84e0dfd86038a4acba6cafdb4ddeef7bfc92c71",
+    "id": "64e6132c966fc499b7f3936c4029523b64815295",
+    "source": "Bharat Connect",
+    "category": "Circulars",
+    "title": "021-Revision in Settlement Guarantee Fund (SGF) Collateral Management Process",
+    "date": "19 Nov, 2026",
+    "pdf_link": "https://www.bharat-connect.com/strapi/uploads/021_Revision_in_Settlement_Guarantee_Fund_SGF_Collateral_Management_Process_aa97d4ac62.pdf",
+    "pdf_filename": "021_Revision_in_Settlement_Guarantee_Fund_SGF_Collateral_Management_Process_aa97d4ac62.pdf",
+    "source_page": "https://www.bharat-connect.com/circulars/",
+    "scraped_at": "2026-12-09T18:46:31.209195+00:00"
+  },
+  {
+    "id": "9cc2e0e3258db51e12eabe3ca39780ede07f61c2",
     "source": "Bharat Connect",
     "category": "Circulars",
     "title": "019-Guidelines for Settlement of Bill Payment Transactions",
     "date": "24 Oct, 2026",
-    "pdf_link": "https://www.bharat-connect.com/strapi/uploads/019_Guidelines_for_Settlement_of_Bill_Payment_Transactions_9aa7e5e10b.pdf",
-    "pdf_filename": "019_Guidelines_for_Settlement_of_Bill_Payment_Transactions_9aa7e5e10b.pdf",
+    "pdf_link": "https://www.bharat-connect.com/strapi/uploads/019_Guidelines_for_Settlement_of_Bill_Payment_Transactions_2fe27bc4bc.pdf",
+    "pdf_filename": "019_Guidelines_for_Settlement_of_Bill_Payment_Transactions_2fe27bc4bc.pdf",
     "source_page": "https://www.bharat-connect.com/circulars/",
-    "scraped_at": "2026-10-29T18:47:08.084455+00:00"
+    "scraped_at": "2026-12-09T18:46:31.209309+00:00"
   },
   {
-    "id": "7d954687c3b31034ed353f2d0619242e629a3b8a",
+    "id": "67ccbf9adfcb1413fb17bdca9df34d16ebde3eaf",
     "source": "Bharat Connect",
     "category": "Circulars",
     "title": "018-Display of Biller Logo on Payment Confirmation Page",
     "date": "24 Oct, 2026",
-    "pdf_link": "https://www.bharat-connect.com/strapi/uploads/018_Display_of_Biller_Logo_on_Payment_Confirmation_Page_5eb66be050.pdf",
-    "pdf_filename": "018_Display_of_Biller_Logo_on_Payment_Confirmation_Page_5eb66be050.pdf",
+    "pdf_link": "https://www.bharat-connect.com/strapi/uploads/018_Display_of_Biller_Logo_on_Payment_Confirmation_Page_d85c3e85ef.pdf",
+    "pdf_filename": "018_Display_of_Biller_Logo_on_Payment_Confirmation_Page_d85c3e85ef.pdf",
     "source_page": "https://www.bharat-connect.com/circulars/",
-    "scraped_at": "2026-10-29T18:47:08.084639+00:00"
+    "scraped_at": "2026-12-09T18:46:31.209388+00:00"
   }
 ]
