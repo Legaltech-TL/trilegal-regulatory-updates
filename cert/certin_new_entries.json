@@ -1,38 +1,3 @@
 [
-  {
-    "id":"a89b42ec0e2d2520",
-    "title":"CERT-In Vulnerability Note  CIVN-2026-0598",
-    "date":"December 09, 2026",
-    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0598",
-    "category":"Latest Security Alert",
-    "content":"CERT-In Vulnerability Note \n                                                                      CIVN-2026-0598\nMultiple Vulnerabilities in Microsoft Products\nOriginal Issue Date:December  09, 2026\nSeverity Rating: CRITICAL\nSoftware Affected\nMicrosoft Exchange Server\nMicrosoft Copilot\nAzure Center for SAP Solutions\nAzure Portal\nAzure API Management (APIM)\nOverview\nMultiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system.\nTarget Audience:\nIndividuals and IT administrators, security teams responsible for maintaining and updating Microsoft products.\nRisk Assessment:\nHigh risk of unauthorized access, system compromise, and service disruption.\nImpact Assessment:\nPotential for remote code execution, privilege escalation, and disclosure of sensitive information.\nDescription\nMultiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system.\nThese vulnerabilities exist in Microsoft products due to improper input validation, access control weakness, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.\nNote:\nCVE-2026-145693\nand\nCVE-2026-139934\nare being actively exploited in the wild.\nSolution\nApply appropriate security updates as mentioned in:\nhttps:\/\/msrc.microsoft.com\/update-guide\/releaseNote\/Dec-2026\nVendor Information\nMicrosoft\nhttps:\/\/msrc.microsoft.com\/\nReferences\nMicrosoft\nhttps:\/\/msrc.microsoft.com\/update-guide\/en-US\/vulnerability\/CVE-2026-69515\nhttps:\/\/msrc.microsoft.com\/update-guide\/en-US\/vulnerability\/CVE-2026-145693\nhttps:\/\/msrc.microsoft.com\/update-guide\/en-US\/vulnerability\/CVE-2026-118743\nhttps:\/\/msrc.microsoft.com\/update-guide\/en-US\/vulnerability\/CVE-2026-133300\nhttps:\/\/msrc.microsoft.com\/update-guide\/en-US\/vulnerability\/CVE-2026-139934\nCVE Name\nCVE-2026-69515\nCVE-2026-145693\nCVE-2026-118743\nCVE-2026-133300\nCVE-2026-139934\nDisclaimer\nThe information provided herein is on \"as is\" basis, without warranty of any kind.\nContact Information\nEmail: info@cert-in.org.in  Phone: +91-11-22902657\nPostal address\nIndian Computer Emergency Response Team (CERT-In)\nMinistry of Electronics and Information Technology\nGovernment of India\nElectronics Niketan\n6, CGO Complex, Lodhi Road,\nNew Delhi - 110 003\nIndia",
-    "scraped_at":"2026-12-09 17:56:00"
-  },
-  {
-    "id":"91caeb27f2a589d7",
-    "title":"CERT-In Vulnerability Note  CIVN-2026-0597",
-    "date":"December 09, 2026",
-    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0597",
-    "category":"Latest Security Alert",
-    "content":"",
-    "scraped_at":"2026-12-09 17:56:00"
-  },
-  {
-    "id":"b3244e13a0a4a960",
-    "title":"CERT-In Vulnerability Note  CIVN-2026-0596",
-    "date":"December 09, 2026",
-    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0596",
-    "category":"Latest Security Alert",
-    "content":"",
-    "scraped_at":"2026-12-09 17:56:00"
-  },
-  {
-    "id":"93efa0459a27b554",
-    "title":"CERT-In Advisory   CIAD-2026-0064",
-    "date":"December 09, 2026",
-    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0064",
-    "category":"Latest Security Alert",
-    "content":"",
-    "scraped_at":"2026-12-09 17:56:00"
-  }
+
 ]
