@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "6e6e744da4188d2d11f6ead50dfcdceb8efafb38",
+    "date": "Dec 09, 2026",
+    "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+    "link": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+    "pdf_link": "",
+    "pdf_filename": "Circular_Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission..pdf",
+    "pdf_downloaded": "no",
+    "created_at": "2026-12-09T15:28:32.444208Z",
+    "source_commit": "eb4b2129899305be504c27e26f1fe197f17c85f7",
+    "category": "Circular",
+    "error": "detail_timeout: Page.goto: Download is starting\nCall log:\n  - navigating to \"https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance"
+  }
+]
