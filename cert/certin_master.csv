@@ -22254,3 +22254,64 @@ India",2026-12-07 15:17:54
 bfe206f9a7bb60bf,CERT-In Vulnerability Note  CIVN-2026-0591,"December 07, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0591,Latest Security Alert,,2026-12-07 15:17:54
 d05a9c0f0c7bc2fb,CERT-In Vulnerability Note  CIVN-2026-0595,"December 08, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0595,Latest Security Alert,,2026-12-08 15:30:02
 15153fc835d1d49c,CERT-In Vulnerability Note  CIVN-2026-0594,"December 08, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0594,Latest Security Alert,,2026-12-08 15:30:02
+a89b42ec0e2d2520,CERT-In Vulnerability Note  CIVN-2026-0598,"December 09, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0598,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0598
+Multiple Vulnerabilities in Microsoft Products
+Original Issue Date:December  09, 2026
+Severity Rating: CRITICAL
+Software Affected
+Microsoft Exchange Server
+Microsoft Copilot
+Azure Center for SAP Solutions
+Azure Portal
+Azure API Management (APIM)
+Overview
+Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system.
+Target Audience:
+Individuals and IT administrators, security teams responsible for maintaining and updating Microsoft products.
+Risk Assessment:
+High risk of unauthorized access, system compromise, and service disruption.
+Impact Assessment:
+Potential for remote code execution, privilege escalation, and disclosure of sensitive information.
+Description
+Multiple vulnerabilities have been reported in Microsoft products which could be exploited by an attacker to execute arbitrary code, gain elevated privileges or perform spoofing attacks on the targeted system.
+These vulnerabilities exist in Microsoft products due to improper input validation, access control weakness, and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.
+Note:
+CVE-2026-145693
+and
+CVE-2026-139934
+are being actively exploited in the wild.
+Solution
+Apply appropriate security updates as mentioned in:
+https://msrc.microsoft.com/update-guide/releaseNote/Dec-2026
+Vendor Information
+Microsoft
+https://msrc.microsoft.com/
+References
+Microsoft
+https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-69515
+https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-145693
+https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-118743
+https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-133300
+https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-139934
+CVE Name
+CVE-2026-69515
+CVE-2026-145693
+CVE-2026-118743
+CVE-2026-133300
+CVE-2026-139934
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-09 17:56:00
+91caeb27f2a589d7,CERT-In Vulnerability Note  CIVN-2026-0597,"December 09, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0597,Latest Security Alert,,2026-12-09 17:56:00
+b3244e13a0a4a960,CERT-In Vulnerability Note  CIVN-2026-0596,"December 09, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0596,Latest Security Alert,,2026-12-09 17:56:00
+93efa0459a27b554,CERT-In Advisory   CIAD-2026-0064,"December 09, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0064,Latest Security Alert,,2026-12-09 17:56:00
