@@ -22318,3 +22318,122 @@ b3244e13a0a4a960,CERT-In Vulnerability Note  CIVN-2026-0596,"December 09, 2026",
 5b3678f912dee2f6,CERT-In Vulnerability Note  CIVN-2026-0601,"December 10, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0601,Latest Security Alert,,2026-12-10 19:44:18
 7a6add904127b725,CERT-In Vulnerability Note  CIVN-2026-0600,"December 10, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0600,Latest Security Alert,,2026-12-10 19:44:18
 51dc99d64fb3c659,CERT-In Vulnerability Note  CIVN-2026-0599,"December 10, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0599,Latest Security Alert,,2026-12-10 19:44:18
+1bb33ddb4a970228,CERT-In Vulnerability Note  CIVN-2026-0603,"December 11, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0603,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0603
+Cross-Site Scripting Vulnerability in UNext Lab Environment
+Original Issue Date:December  11, 2026
+Severity Rating: HIGH
+Systems Affected
+UNext Labs version v7.47.0
+Overview
+A vulnerability has been reported in UNext Labs, which could allow an unauthenticated remote attacker to access the authentication JWT cookie of a logged-in user, potentially resulting in session hijacking and unauthorized access to the user's account on the targeted system.
+Target Audience:
+All end-user Organizations and individuals using UNext Labs
+Risk Assessment:
+Potential unauthorized access to a student¿s account through session-cookie theft, which may lead to account takeover and access to student information.
+Impact Assessment:
+Potential session hijacking and unauthorized access to a logged-in student's account.
+Description
+The UNext Labs is a web-based platform that provides coding-lab functionality, allowing users to write and execute code and view the output through a preview component.
+This vulnerability exists in the UNext Labs due to the coding-lab preview functionality executing untrusted JavaScript within the same origin as the main application, in conjunction with the authentication JWT cookie being configured without the HttpOnly attribute. An attacker could exploit this vulnerability by enticing a logged-in user to execute specially crafted JavaScript through the coding-lab preview on the targeted system.
+Successful exploitation of this vulnerability could allow the attacker to access the authentication JWT cookie of the logged-in user, potentially resulting in session hijacking and unauthorized access to the users account on the targeted system.
+Credit
+This vulnerability is reported by Vikas Verma.
+Solution
+Upgrade UNext Labs to v7.47.1
+https://labs.u-next.com
+Vendor Information
+UNext Learning
+https://labs.u-next.com
+References
+UNext Learning
+https://labs.u-next.com
+CVE Name
+CVE-2026-149519
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-11 20:50:40
+3a3be3510f4a6b78,CERT-In Vulnerability Note  CIVN-2026-0602,"December 11, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0602,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0602
+Multiple Vulnerabilities in Tenda A9 N300 Wireless Universal Range Extender
+Original Issue Date:December  11, 2026
+Severity Rating: CRITICAL
+Systems Affected
+Tenda A9 N300 Wireless Universal Range Extender (Hardware Version: V1.1 and Firmware Version: V12.01.01.23_multi)
+Overview
+Multiple vulnerabilities have been reported in Tenda A9 N300 Wireless Universal Range Extender, which could allow an attacker to obtain sensitive credentials, gain unauthorized administrative access and compromise the connected wireless network and the targeted device.
+Target Audience:
+Users and network administrators of the affected Tenda A9 N300 Wireless Universal Range Extender.
+Risk Assessment:
+Risk of unauthorized disclosure of administrative and Wi-Fi credentials, session hijacking and compromise of the affected device and connected wireless network.
+Impact Assessment:
+Potential for credential disclosure, unauthorized administrative access, exposure of stored sensitive information, reconfigure device and compromise the connected wireless network.
+Description
+The Tenda A9 N300 Wireless Universal Range Extender is a wireless networking device that extends the coverage of existing Wi-Fi network.
+1. Plaintext Credential Transmission Vulnerability
+(
+CVE-2026-146489
+)
+This vulnerability exists in the Tenda A9 N300 Wireless Universal Range Extender due to the use of an open wireless network during initial configuration and transmission of setup credentials over unencrypted HTTP. An unauthenticated attacker within wireless range could exploit this vulnerability by connecting to the open setup network and intercepting HTTP traffic sent to the setup wizard endpoint.
+Successful exploitation of this vulnerability could allow the attacker to obtain the configured Wi-Fi network name (SSID) and password and then gain unauthorized access to the wireless network of the targeted device.
+2. Cleartext Credentials Transmission Vulnerability
+(
+CVE-2026-146490
+)
+This vulnerability exists in the Tenda A9 N300 Wireless Universal Range Extender due to the transmission of login credentials and password change data over unencrypted HTTP connections at the web management interface. An attacker on the same network could exploit this vulnerability by intercepting login or password change requests and recovering the transmitted credentials.
+Successful exploitation of this vulnerability could allow the attacker to obtain the administrator credentials and gain unauthorized access to the targeted device.
+3. Missing Encryption Vulnerability
+(
+CVE-2026-146491
+)
+This vulnerability exists in the Tenda A9 N300 Wireless Universal Range Extender due to the use of reversible Base64 encoding to protect credentials during transmission and processing. An attacker on the same network could exploit this vulnerability by intercepting the network traffic and decode the Base64 encoded credentials.
+Successful exploitation of this vulnerability could allow the attacker to obtain administrator credentials and reconfigure the targeted device.
+4. Insecure Credentials Storage Vulnerability
+(
+CVE-2026-146492
+)
+This vulnerability exists in the Tenda A9 N300 Wireless Universal Range Extender due to storage of credentials directly in plaintext or reversible Base64 encoding inside the device configuration storage, SPI Flash and within the firmware. An attacker with physical access could exploit this vulnerability by accessing the firmware, the configuration storage and the SPI flash dump to extract the stored credentials.
+Successful exploitation of this vulnerability could allow the attacker to obtain administrator credentials and Wi-Fi PSK and to gain unauthorized access to the connected wireless network or the targeted device.
+5. Insecure Session Cookie Flags Vulnerability
+(
+CVE-2026-146493
+)
+This vulnerability exists in the Tenda A9 N300 Wireless Universal Range Extender due to misconfiguration of ¿Secure¿ and ¿HttpOnly¿ flags on session cookies at the web management interface. A remote attacker could exploit this vulnerability by capturing the session cookies transmitted over the unsecure HTTP connection.
+Successful exploitation of this vulnerability could allow the attacker to obtain session related information and gain unauthorized administrative access to the targeted device.
+Credit
+These vulnerabilities are reported by Aaron J. Jose.
+Solution
+Upgrade Tenda A9 N300 Wireless Universal Range Extender to patched version V12.01.01.25
+Vendor Information
+Tenda India
+https://www.tendacn.com/product/help/A9
+References
+Tenda India
+https://www.tendacn.com/product/help/A9
+CVE Name
+CVE-2026-146489
+CVE-2026-146490
+CVE-2026-146491
+CVE-2026-146492
+CVE-2026-146493
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-11 20:50:40
