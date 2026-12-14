@@ -22437,3 +22437,289 @@ Electronics Niketan
 6, CGO Complex, Lodhi Road,
 New Delhi - 110 003
 India",2026-12-11 20:50:40
+5ef876603e2de9e3,CERT-In Vulnerability Note  CIVN-2026-0608,"December 14, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0608,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0608
+Multiple Vulnerabilities in Adobe Products
+Original Issue Date:December  14, 2026
+Severity Rating: CRITICAL
+Software Affected
+Adobe ColdFusion 2025 versions prior to 2025.15
+Adobe ColdFusion 2023 versions prior to 2023.27
+Adobe Experience Manager (AEM) Cloud Service (CS) versions prior to 2026.10.29251
+Adobe Experience Manager (AEM) 6.5 versions prior to Service Pack 26
+Adobe Experience Manager (AEM) 6.5 LTS versions prior to Service Pack 3
+Adobe Illustrator 2027 versions prior to 31.0.1
+Adobe Illustrator versions prior to 30.8.3
+Adobe Commerce (including Magento Open Source) packages:
+magento/services-id versions prior to 3.3.7
+magento/services-connector versions prior to 1.3.9
+magento/graph-ql-bff versions prior to 1.0.6
+adobe-commerce/module-commerce-aco-exporter versions prior to 1.2.2
+magento/module-saas-common versions prior to 103.6.2
+Adobe Bridge versions prior to 17.0.1
+Adobe Bridge (LTS) versions prior to 16.0.9
+Adobe Experience Manager Forms 6.5 (JEE) versions prior to 6.5.26.0
+Adobe Experience Manager Forms 6.5 LTS (JEE) versions prior to LTS SP3 HF (AEMForms-6.6.0-0015)
+Adobe Dreamweaver versions prior to 21.8.3
+Adobe InCopy versions prior to 22.0.1
+Adobe InCopy (LTS) versions prior to 21.6.1
+Adobe Acrobat Continuous versions prior to 26.003.22210
+Acrobat Reader Continuous versions prior to 26.003.22210
+Acrobat 2024 Classic 2024 versions prior to 24.001.30529
+Adobe InDesign versions prior to 22.0.1
+Adobe InDesign (LTS) versions prior to 21.6.1
+Overview
+Multiple vulnerabilities have been reported in Adobe products which could allow a remote attacker to execute arbitrary code, elevate privileges, bypass security restrictions, access restricted files, cause memory corruption, cause denial of service (DoS) conditions, disclose sensitive information, and gain unauthorized access on the targeted system.
+Target Audience:
+Individuals and organizations using affected Adobe products.
+Risk Assessment:
+High risk of arbitrary code execution, privilege escalation, and denial-of-service conditions.
+Impact Assessment:
+Potential for complete system compromise, data theft and service disruption.
+Description
+Adobe provides a range of software products for digital content creation, 3D designs and content creation, graphic design, user experience design, content authenticity, and marketing campaign management.
+Multiple vulnerabilities exist in Adobe products due to improper input validation, access control weakness and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, bypass security restrictions, access restricted files, cause memory corruption, cause denial of service (DoS) conditions, disclose sensitive information, and gain unauthorized access on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html
+https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html
+https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
+https://www.adobe.com/trust/security/products/commerce/apsb26-237.html
+https://www.adobe.com/trust/security/products/bridge/apsb26-226.html
+https://www.adobe.com/trust/security/products/aem-forms/apsb26-106.html
+https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
+https://www.adobe.com/trust/security/products/incopy/apsb26-177.html
+https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+https://www.adobe.com/trust/security/products/indesign/apsb26-186.html
+Vendor Information
+Adobe
+https://www.adobe.com/trust/security.html/
+References
+https://www.adobe.com/trust/security/products/coldfusion/apsb26-192.html
+https://www.adobe.com/trust/security/products/experience-manager/apsb26-236.html
+https://www.adobe.com/trust/security/products/illustrator/apsb26-207.html
+https://www.adobe.com/trust/security/products/commerce/apsb26-237.html
+https://www.adobe.com/trust/security/products/bridge/apsb26-226.html
+https://www.adobe.com/trust/security/products/aem-forms/apsb26-106.html
+https://www.adobe.com/trust/security/products/dreamweaver/apsb26-224.html
+https://www.adobe.com/trust/security/products/incopy/apsb26-177.html
+https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+https://www.adobe.com/trust/security/products/indesign/apsb26-186.html
+CVE Name
+CVE-2026-130526
+CVE-2026-138008
+CVE-2026-136785
+CVE-2026-136790
+CVE-2026-136791
+CVE-2026-138009
+CVE-2026-141494
+CVE-2026-141493
+CVE-2026-137432
+CVE-2026-141478
+CVE-2026-141499
+CVE-2026-141480
+CVE-2026-141487
+CVE-2026-141496
+CVE-2026-141486
+CVE-2026-141485
+CVE-2026-141490
+CVE-2026-141484
+CVE-2026-141501
+CVE-2026-141500
+CVE-2026-121331
+CVE-2026-121327
+CVE-2026-121325
+CVE-2026-121319
+CVE-2026-121317
+CVE-2026-121315
+CVE-2026-121329
+CVE-2026-121321
+CVE-2026-121311
+CVE-2026-141505
+CVE-2026-141504
+CVE-2026-141503
+CVE-2026-138015
+CVE-2026-138014
+CVE-2026-132874
+CVE-2026-132868
+CVE-2026-132869
+CVE-2026-127033
+CVE-2026-122376
+CVE-2026-125728
+CVE-2026-132875
+CVE-2026-121275
+CVE-2026-121274
+CVE-2026-132872
+CVE-2026-122379
+CVE-2026-132871
+CVE-2026-132870
+CVE-2026-122373
+CVE-2026-121272
+CVE-2026-48400
+CVE-2026-141165
+CVE-2026-141168
+CVE-2026-141475
+CVE-2026-141162
+CVE-2026-141161
+CVE-2026-141167
+CVE-2026-141169
+CVE-2026-141163
+CVE-2026-141164
+CVE-2026-141474
+CVE-2026-130532
+CVE-2026-138017
+CVE-2026-140209
+CVE-2026-138022
+CVE-2026-140208
+CVE-2026-140200
+CVE-2026-140198
+CVE-2026-140195
+CVE-2026-140172
+CVE-2026-140169
+CVE-2026-140158
+CVE-2026-140143
+CVE-2026-140140
+CVE-2026-140061
+CVE-2026-140215
+CVE-2026-140210
+CVE-2026-138020
+CVE-2026-138018
+CVE-2026-140192
+CVE-2026-140188
+CVE-2026-140178
+CVE-2026-140161
+CVE-2026-140157
+CVE-2026-140154
+CVE-2026-140151
+CVE-2026-140149
+CVE-2026-140146
+CVE-2026-140141
+CVE-2026-140137
+CVE-2026-140213
+CVE-2026-140212
+CVE-2026-140214
+CVE-2026-140206
+CVE-2026-130538
+CVE-2026-130535
+CVE-2026-130534
+CVE-2026-121303
+CVE-2026-125726
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-14 20:51:19
+7fca90228f8bf7e0,CERT-In Vulnerability Note  CIVN-2026-0607,"December 14, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0607,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0607
+Information Disclosure Vulnerability in Microsoft IIS (IIS2Bleed)
+Original Issue Date:December  14, 2026
+Severity Rating: CRITICAL
+Software Affected
+Windows 10 Version 21H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems
+Windows 10 Version 22H2 for ARM64-based Systems, x64-based Systems, and 32-bit Systems
+Windows 11 Version 24H2 for ARM64-based Systems, and x64-based Systems
+Windows 11 Version 25H2 for ARM64-based Systems, and x64-based Systems
+Windows 11 Version 26H2 for ARM64-based Systems, and x64-based Systems
+Windows 11 version 26H1 for ARM64-based Systems, and x64-based Systems
+Windows Server 2019, 2022, and 2025
+Windows Server 2019, 2022, and 2025 (Server Core installation)
+Windows 10 Version 1809 for x64-based Systems and 32-bit Systems
+Overview
+A vulnerability has been reported in Microsoft Windows products which could allow a remote attacker to disclose sensitive information on the targeted system.
+Target Audience:
+Users of Microsoft Windows operating systems.
+Risk Assessment:
+High risk of unauthorized disclosure of sensitive information.
+Impact Assessment:
+Potential for disclosure of sensitive information, unauthorized access, arbitrary code execution, and full system compromise.
+Description
+This vulnerability exists in Microsoft Windows due to an out-of-bounds read in windows HTTP.sys. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.
+Successful exploitation of this vulnerability could allow an attacker to disclose sensitive information on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705
+Vendor Information
+Microsoft
+https://www.microsoft.com/
+References
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705
+https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+CVE Name
+CVE-2026-145705
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-14 20:51:19
+3c6dbf551727884e,CERT-In Vulnerability Note  CIVN-2026-0606,"December 14, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0606,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0606
+Remote Code Execution Vulnerability in Microsoft Internet Information Services
+Original Issue Date:December  14, 2026
+Severity Rating: MEDIUM
+Software Affected
+Microsoft Windows 10 Version 1607
+Microsoft Windows 10 Version 1809
+Microsoft Windows 10 Version 21H2
+Microsoft Windows 10 Version 22H2
+Microsoft Windows 11 Version 24H2
+Microsoft Windows 11 Version 25H2
+Microsoft Windows 11 Version 26H1
+Microsoft Windows 11 Version 26H2
+Microsoft Windows Server 2016
+Microsoft Windows Server 2019
+Microsoft Windows Server 2022
+Microsoft Windows Server 2025
+Microsoft Windows Server 2016 (Server Core installation)
+Microsoft Windows Server 2019 (Server Core installation)
+Microsoft Windows Server 2022 (Server Core installation)
+Microsoft Windows Server 2025 (Server Core installation)
+Overview
+A vulnerability has been reported in Microsoft Internet Information Services (IIS) that could allow an unauthenticated remote attacker to bypass application access restrictions and potentially execute arbitrary code on an affected system.
+Target Audience:
+All organizations using affected Windows systems running Internet Information Services (IIS).
+Risk Assessment:
+High risk of unauthorized access, sensitive information disclosure, and remote code execution.
+Impact Assessment:
+Potential for unauthorized access to protected resources, exposure of sensitive information, and compromise of affected applications.
+Description
+Microsoft Internet Information Services (IIS) is a web server platform used to host websites, web applications, and services on Windows systems.
+This vulnerability exists in IIS due to improper resolution of path equivalence. An unauthenticated remote attacker could exploit this vulnerability by sending specially crafted HTTP requests to an affected IIS application.
+Successful exploitation could allow the attacker to bypass configuration-based access restrictions in applications using ASP.NET Forms authentication, potentially resulting in unauthorized access to protected functionality, sensitive information disclosure, denial-of-service, or remote code execution.
+Note: This vulnerability is being exploited in the wild. Users are advised to apply patches immediately.
+Solution
+Apply appropriate security updates as mentioned in
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519
+Vendor Information
+Microsoft
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519
+References
+https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519
+CVE Name
+CVE-2026-105519
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-14 20:51:19
