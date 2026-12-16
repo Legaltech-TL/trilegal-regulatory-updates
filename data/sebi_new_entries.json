@@ -1,27 +1,14 @@
 [
   {
-    "id": "c61e6ad17ed92d8dcb1677bc86dca7b92b1c1753",
-    "date": "Dec 15, 2026",
-    "title": "Review of Periodic Reporting format for Credit Rating Agencies",
-    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+    "id": "c6418226b8dc6847c2881130ff94d906631dd1f1",
+    "date": "Dec 16, 2026",
+    "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
     "pdf_link": "https://www.sebi.gov.in/pdf/guidelines-of-data-sharing-final.pdf",
-    "pdf_filename": "Circular_Review of Periodic Reporting format for Credit Rating Agencies.pdf",
+    "pdf_filename": "Circular_Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related in.pdf",
     "pdf_downloaded": "no",
-    "created_at": "2026-12-15T22:01:31.903806Z",
-    "source_commit": "bec9685d7961608f7a998fce924e91d0521bade5",
-    "category": "Circular",
-    "error": ""
-  },
-  {
-    "id": "afb9ddbb14511d83083e2a0e543a2984f33157af",
-    "date": "Dec 15, 2026",
-    "title": "Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs",
-    "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
-    "pdf_link": "https://www.sebi.gov.in/pdf/guidelines-of-data-sharing-final.pdf",
-    "pdf_filename": "Circular_Rationalisation and harmonisation of disclosures relating to executive remuneration by AMCs.pdf",
-    "pdf_downloaded": "no",
-    "created_at": "2026-12-15T22:01:36.533123Z",
-    "source_commit": "bec9685d7961608f7a998fce924e91d0521bade5",
+    "created_at": "2026-12-16T13:43:50.169807Z",
+    "source_commit": "6639474dfdbc63345d0e90bb021303d831638f25",
     "category": "Circular",
     "error": ""
   }
