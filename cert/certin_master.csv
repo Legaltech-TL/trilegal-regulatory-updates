@@ -22723,3 +22723,54 @@ Electronics Niketan
 6, CGO Complex, Lodhi Road,
 New Delhi - 110 003
 India",2026-12-14 20:51:19
+7c96b37450a4807a,CERT-In Vulnerability Note  CIVN-2026-0610,"December 15, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0610,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0610
+Improper Signature Validation Vulnerability in PAN-OS
+Original Issue Date:December  15, 2026
+Severity Rating: HIGH
+Software Affected
+PAN-OS 12.2 versions prior to 12.2.4-h5
+PAN-OS 12.1 versions prior to 12.1.4-h16, 12.1.7-h16, 12.1.10-h7 or 12.1.11-h1, as appli-cable.
+PAN-OS 11.2 versions prior to 11.2.4-h26, 11.2.7-h26, 11.2.10-h20, 11.2.13-h7 or 11.2.16-h4, as applicable.
+PAN-OS 11.1 versions prior to 11.1.4-h41, 11.1.6-h43, 11.1.7-h15, 11.1.10-h39, 11.1.13-h19 or 11.1.16-h8, as applicable.
+PAN-OS 10.2 versions prior to 10.2.7-h42, 10.2.10-h46, 10.2.13-h30, 10.2.16-h15 or 10.2.18-h16, as applicable.
+Prisma Access 12.1 versions prior to 12.1.10-h7.
+Prisma Access 11.2 versions prior to 11.2.7-h26.
+Prisma Access 10.2 versions prior to 10.2.10-h46.
+Overview
+Improper Signature Validation vulnerability has been reported in PAN-OS which could allow unauthenticated attacker to cause denial of service (DoS) or initiate unauthorized requests from the firewall to internal services.
+Target Audience:
+All end-user organizations and individuals using PAN-OS.
+Risk Assessment:
+High risk of denial-of-service (DoS).
+Impact Assessment:
+Potential for denial-of-service (DoS).
+Description
+PAN-OS is the operating system that powers Palo Alto Networks next-generation firewalls, providing network security, threat prevention, traffic management, and access control capabilities.
+Improper Signature Validation vulnerability has been reported in PAN-OS due to improper validation of cryptographic signatures in the SAML authentication feature of PAN-OS. An unauthenticated remote attacker could exploit this vulnerability by sending a specially crafted SAML response to an affected device. Repeated exploitation attempts may cause the firewall to reboot and enter maintenance mode.
+Successful exploitation of this vulnerability could an unauthenticated attacker to cause denial of service (DoS), resulting in firewall reboots and entry into maintenance mode, or trigger unauthorised requests from the firewall to internal services.
+Note: This vulnerability is being exploited in wild. Users are advised to patch immediately.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://security.paloaltonetworks.com/CVE-2026-0342
+Vendor Information
+PAN-OS
+https://docs.paloaltonetworks.com/pan-os/
+References
+https://security.paloaltonetworks.com/CVE-2026-0342
+CVE Name
+CVE-2026-0342
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-16 00:22:20
+8eb4dbb8d8423452,CERT-In Vulnerability Note  CIVN-2026-0609,"December 15, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0609,Latest Security Alert,,2026-12-16 00:22:20
+d4f19b30c2174193,Exploitation of Microsoft ASP.NET and IIS Security Vulnerabilities,"December 15, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3654,Current Activities,,2026-12-16 00:22:20
