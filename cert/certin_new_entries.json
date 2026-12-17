@@ -1,3 +1,29 @@
 [
-
+  {
+    "id":"608967a2be4a0e35",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0615",
+    "date":"December 17, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0615",
+    "category":"Latest Security Alert",
+    "content":"CERT-In Vulnerability Note \n                                                                      CIVN-2026-0615\nRemote code execution vulnerability in ExifTool\nOriginal Issue Date:December  17, 2026\nSeverity Rating: CRITICAL\nSoftware Affected\nExifTool versions 13.20 to versions prior to 13.68.\nOverview\nA vulnerability has been reported in ExifTool, which could allow a remote attacker to execute arbitrary code on the affected system.\nTarget Audience:\nAll organizations and individuals using ExifTool.\nRisk Assessment:\nHigh risk of remote code execution.\nImpact Assessment:\nPotential for compromise of affected system.\nDescription\nExifTool is a tool used to view, edit, and manage metadata embedded in images, videos, and other file formats.\nThe vulnerability exists in ExifTool due to improper handling of JSON objects in image metadata, potentially allowing arbitrary Perl code execution through unsafe dynamic evaluation (eval) when copying metadata tags.\nSuccessful exploitation of the vulnerability could allow a remote attacker to execute arbitrary code on the affected system.\nSolution\nApply appropriate updates as mentioned by the vendor:\nhttps:\/\/exiftool.org\/history.html\nVendor Information\nExifTool\nhttps:\/\/exiftool.org\/\nReferences\nhttps:\/\/docs.gitlab.com\/releases\/patches\/patch-release-gitlab-19-6-4-released\/\nhttps:\/\/metacpan.org\/release\/EXIFTOOL\/Image-ExifTool-13.68\/changes\nhttps:\/\/thehackernews.com\/2026\/12\/gitlab-patches-critical-exiftool-flaw.html\nCVE Name\nCVE-2026-151084\nDisclaimer\nThe information provided herein is on \"as is\" basis, without warranty of any kind.\nContact Information\nEmail: info@cert-in.org.in  Phone: +91-11-22902657\nPostal address\nIndian Computer Emergency Response Team (CERT-In)\nMinistry of Electronics and Information Technology\nGovernment of India\nElectronics Niketan\n6, CGO Complex, Lodhi Road,\nNew Delhi - 110 003\nIndia",
+    "scraped_at":"2026-12-17 14:37:51"
+  },
+  {
+    "id":"6298ed56536a570c",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0614",
+    "date":"December 17, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614",
+    "category":"Latest Security Alert",
+    "content":"",
+    "scraped_at":"2026-12-17 14:37:51"
+  },
+  {
+    "id":"ff4812ee1c55d239",
+    "title":"CERT-In Advisory   CIAD-2026-0065",
+    "date":"December 17, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0065",
+    "category":"Latest Security Alert",
+    "content":"",
+    "scraped_at":"2026-12-17 14:37:51"
+  }
 ]
