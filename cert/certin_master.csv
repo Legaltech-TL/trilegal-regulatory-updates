@@ -22822,3 +22822,137 @@ New Delhi - 110 003
 India",2026-12-17 14:37:51
 6298ed56536a570c,CERT-In Vulnerability Note  CIVN-2026-0614,"December 17, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0614,Latest Security Alert,,2026-12-17 14:37:51
 ff4812ee1c55d239,CERT-In Advisory   CIAD-2026-0065,"December 17, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0065,Latest Security Alert,,2026-12-17 14:37:51
+aa5219ba369626e3,CERT-In Vulnerability Note  CIVN-2026-0618,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0618,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0618
+Command Injection Vulnerability in Barracuda Email Security Gateway (ESG)
+Original Issue Date:December  18, 2026
+Severity Rating: CRITICAL
+Software Affected
+Barracuda Email Security Gateway (ESG) 9.4.x
+Barracuda Email Security Gateway (ESG) 9.3.x
+Barracuda Email Security Gateway (ESG) 9.2.x
+Barracuda Email Security Gateway (ESG) 9.1.x and prior
+Overview
+A vulnerability has been reported in the web interface component of Barracuda Email Security Gateway (ESG) appliances, which could allow an unauthenticated remote attacker to execute arbitrary commands on the affected appliance with root-level privileges.
+Target Audience:
+All organizations and individuals using the affected versions of Barracuda Email Security Gateway (ESG).
+Risk Assessment:
+High risk of execute arbitrary commands, gain unauthorized access and compromise of affected systems.
+Impact Assessment:
+Potential for execute arbitrary commands, gain unauthorized access and compromise of affected systems.
+Description
+Barracuda Email Security Gateway (ESG) is a security appliance designed to protect email communications.
+This vulnerability exists in the web interface component of Barracuda Email Security Gateway (ESG) appliances due to improper authentication enforcement and insufficient input sanitization when processing data from the appliances log files.
+An unauthenticated remote attacker with network access to the ESG web interface could exploit this vulnerability by injecting crafted content into appliance log files and subsequently triggering the vulnerable web interface component.
+Successful exploitation could allow an attacker to execute arbitrary commands on the affected appliance with root-level privileges.
+Note: This vulnerability (
+CVE-2026-151754
+) is being actively exploited in the wild. Users are advised to apply patches immediately.
+Solution
+Apply appropriate security updates as mentioned by the vendor:
+https://trust.barracuda.com/security/cve-2026-151754
+Vendor Information
+Barracuda
+https://trust.barracuda.com/security/cve-2026-151754
+References
+https://trust.barracuda.com/security/cve-2026-151754
+CVE Name
+CVE-2026-151754
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-18 10:32:43
+86d1fa8d03b1aa52,CERT-In Vulnerability Note  CIVN-2026-0617,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0617,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0617
+Remote Code Execution Vulnerability in Node.js
+Original Issue Date:December  18, 2026
+Severity Rating: CRITICAL
+Software Affected
+Node.js 26.x versions prior to 26.15.1
+Node.js 27.x Alpha releases up to and including 27.0.0-alpha.0.3.0
+Overview
+A vulnerability has been reported in Node.js, which could allow a remote unauthenticated attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.
+Target Audience:
+All end user organizations and individuals using affected versions of Node.js.
+Risk Assessment:
+High risk of arbitrary code execution and denial of service.
+Impact Assessment:
+Potential for execute arbitrary code and cause denial of service (DoS) conditions.
+Description
+Node.js is an open-source, cross-platform JavaScript runtime environment that enables developers to build scalable server-side and network applications using JavaScript.
+This vulnerability exists in Node.js due to a use-after-free condition in the V8 JSON parser when processing certain malformed, deeply nested JSON documents using `JSON.parse()`. A remote unauthenticated attacker could exploit this vulnerability by sending a specially crafted JSON document to an application using the affected Node.js version, resulting in memory corruption.
+Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code or cause denial of service (DoS) conditions on the targeted system.
+Solution
+Apply appropriate fix/patches as mentioned:
+https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability
+Vendor Information
+nodejs
+https://nodejs.org/
+References
+https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability
+CVE Name
+CVE-2026-143945
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-18 10:32:43
+2b9432163aa9ad1a,CERT-In Vulnerability Note  CIVN-2026-0616,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0616,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0616
+Path Traversal Vulnerability in FortiWeb
+Original Issue Date:December  18, 2026
+Severity Rating: CRITICAL
+Software Affected
+FortiWeb 8.0 versions 8.0.2 through 8.0.5.
+FortiWeb 7.6 versions 7.6.5 through 7.6.9.
+FortiWeb 7.4 versions 7.4.10 through 7.4.13.
+FortiWeb 7.2 version 7.2.12.
+Overview
+Path Traversal vulnerability has been reported in FortiWeb which could allow remote unauthenticated attacker to bypass authentication and execute administrative requests on the targeted system.
+Target Audience:
+All end-user organizations and individuals using FortiWeb.
+Risk Assessment:
+High risk of authentication bypass and privilege escalation.
+Impact Assessment:
+Potential for authentication bypass and privilege escalation.
+Description
+FortiWeb is a Web Application Firewall (WAF) developed by Fortinet that protects web applications and APIs against web-based attacks and malicious traffic.
+Path Traversal vulnerability has been reported in FortiWeb due to improper limitation of a pathname to a restricted directory (¿Path Traversal¿) [CWE-22] in its GUI. An unauthenticated remote attacker could exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges on the targeted system.
+Successful exploitation of this vulnerability could allow an unauthenticated attacker to gain administrative access and perform unauthorised operations on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://fortiguard.fortinet.com/psirt/FG-IR-26-280
+Vendor Information
+FortiWeb
+https://www.fortinet.com/products/web-application-firewall/fortiweb
+References
+https://fortiguard.fortinet.com/psirt/FG-IR-26-280
+CVE Name
+CVE-2026-142383
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-18 10:32:43
