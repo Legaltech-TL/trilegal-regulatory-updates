@@ -1,12 +1,20 @@
 {
-  "generated_at": "2026-12-18T08:59:49.676003",
-  "count": 1,
+  "generated_at": "2026-12-18T12:11:39.153957",
+  "count": 2,
   "items": [
     {
-      "id": "7d143c9662b369f3",
-      "title": "Atal Pension Yojana (APY) Crosses...",
+      "id": "d848fd6c7a8beb4d",
+      "title": "Circular- Clarification on Charge Structure...",
       "publish_date": "",
-      "pdf_url": "https://www.pfrda.org.in/documents/33652/86710/PRESS+RELEASE+10+cr+%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80+and+English+new.pdf",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/151840/Circular-+Clarification+on+Charge+Structure+of+CRAs+under+the+pension+schemes+regulated+by+PFRDA.pdf",
+      "category": "CIRCULAR",
+      "scraped_at": "12/18/2026"
+    },
+    {
+      "id": "689acf5b005d581d",
+      "title": "Circular- Clarification on Charge Structure of CRAs under the pension schemes regulated by PFRDA\nCentral Recordkeeping Agency\nRef: PFRDA/2026/56/REG-CRA/03\nIssue Date: 17-12-2026",
+      "publish_date": "12/17/2026",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/151840/Circular-+Clarification+on+Charge+Structure+of+CRAs+under+the+pension+schemes+regulated+by+PFRDA.pdf",
       "category": "CIRCULAR",
       "scraped_at": "12/18/2026"
     }
