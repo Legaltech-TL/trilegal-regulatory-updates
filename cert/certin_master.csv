@@ -22956,3 +22956,94 @@ Electronics Niketan
 6, CGO Complex, Lodhi Road,
 New Delhi - 110 003
 India",2026-12-18 10:32:43
+1f2b97dbec79e65b,CERT-In Vulnerability Note  CIVN-2026-0621,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0621,Latest Security Alert,,2026-12-18 14:24:52
+b8b800dd727feb5b,CERT-In Vulnerability Note  CIVN-2026-0620,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0620,Latest Security Alert,,2026-12-18 14:24:52
+d99fbc854ae0f76a,CERT-In Vulnerability Note  CIVN-2026-0619,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0619,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0619
+Multiple Vulnerabilities in Wireshark Products
+Original Issue Date:December  18, 2026
+Severity Rating: CRITICAL
+Software Affected
+Wireshark versions prior to 5.0.1
+Wireshark versions 4.6.0 to 4.6.10
+Overview
+Multiple vulnerabilities have been reported in Wireshark which could allow a remote attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.
+Target Audience:
+All organizations and individuals using Wireshark.
+Risk Assessment:
+High risk of remote code execution, unauthorized disclosure of sensitive authentication credentials, memory exhaustion.
+Impact Assessment:
+Potential for system compromise, credential theft, service disruption.
+Description
+Wireshark is a network protocol analyzer used to capture and inspect data packets in real time for trouble shooting, analysis, and security purposes.
+These vulnerabilities exist in Wireshark due to memory management issues, improper authentication, and other security weaknesses in various protocol dissectors and components. A remote attacker could exploit these vulnerabilities by sending specially crafted network packets or by persuading a victim to open a malicious packet capture file.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, obtain sensitive information, or cause denial of service (DoS) conditions on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://www.wireshark.org/security/wnpa-sec-2026-150.html
+https://www.wireshark.org/security/wnpa-sec-2026-151.html
+https://www.wireshark.org/security/wnpa-sec-2026-153.html
+https://www.wireshark.org/security/wnpa-sec-2026-154.html
+https://www.wireshark.org/security/wnpa-sec-2026-155.html
+https://www.wireshark.org/security/wnpa-sec-2026-156.html
+https://www.wireshark.org/security/wnpa-sec-2026-157.html
+https://www.wireshark.org/security/wnpa-sec-2026-158.html
+https://www.wireshark.org/security/wnpa-sec-2026-159.html
+https://www.wireshark.org/security/wnpa-sec-2026-160.html
+https://www.wireshark.org/security/wnpa-sec-2026-161.html
+https://www.wireshark.org/security/wnpa-sec-2026-162.html
+https://www.wireshark.org/security/wnpa-sec-2026-163.html
+https://www.wireshark.org/security/wnpa-sec-2026-164.html
+https://www.wireshark.org/security/wnpa-sec-2026-165.html
+https://www.wireshark.org/security/wnpa-sec-2026-166.html
+Vendor Information
+Wireshark
+https://www.wireshark.org/
+References
+https://www.wireshark.org/security/wnpa-sec-2026-150.html
+https://www.wireshark.org/security/wnpa-sec-2026-151.html
+https://www.wireshark.org/security/wnpa-sec-2026-153.html
+https://www.wireshark.org/security/wnpa-sec-2026-154.html
+https://www.wireshark.org/security/wnpa-sec-2026-155.html
+https://www.wireshark.org/security/wnpa-sec-2026-156.html
+https://www.wireshark.org/security/wnpa-sec-2026-157.html
+https://www.wireshark.org/security/wnpa-sec-2026-158.html
+https://www.wireshark.org/security/wnpa-sec-2026-159.html
+https://www.wireshark.org/security/wnpa-sec-2026-160.html
+https://www.wireshark.org/security/wnpa-sec-2026-161.html
+https://www.wireshark.org/security/wnpa-sec-2026-162.html
+https://www.wireshark.org/security/wnpa-sec-2026-163.html
+https://www.wireshark.org/security/wnpa-sec-2026-164.html
+https://www.wireshark.org/security/wnpa-sec-2026-165.html
+https://www.wireshark.org/security/wnpa-sec-2026-166.html
+CVE Name
+CVE-2026-152845
+CVE-2026-152844
+CVE-2026-152843
+CVE-2026-152842
+CVE-2026-152841
+CVE-2026-152840
+CVE-2026-152839
+CVE-2026-152838
+CVE-2026-152836
+CVE-2026-152837
+CVE-2026-152830
+CVE-2026-152834
+CVE-2026-152835
+CVE-2026-152833
+CVE-2026-152832
+CVE-2026-152831
+CVE-2026-153957
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-18 14:24:52
+f026f27fbe28c5b4,CERT-In Advisory   CIAD-2026-0066,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066,Latest Security Alert,,2026-12-18 14:24:52
