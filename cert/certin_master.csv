@@ -23049,3 +23049,76 @@ India",2026-12-18 14:24:52
 f026f27fbe28c5b4,CERT-In Advisory   CIAD-2026-0066,"December 18, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0066,Latest Security Alert,,2026-12-18 14:24:52
 fba4eb5304ce9ef5,CERT-In Vulnerability Note  CIVN-2026-0623,"December 21, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0623,Latest Security Alert,,2026-12-21 11:48:14
 a0c90786fbffe1e7,CERT-In Vulnerability Note  CIVN-2026-0622,"December 21, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0622,Latest Security Alert,,2026-12-21 11:48:14
+e92b9a3b76a0a3b9,CERT-In Vulnerability Note  CIVN-2026-0624,"December 21, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0624,Latest Security Alert,,2026-12-21 17:13:58
+6ffdf0710d3c0d00,CERT-In Advisory   CIAD-2026-0067,"December 21, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0067,Latest Security Alert,"CERT-In Advisory  
+                                                                      CIAD-2026-0067
+Multiple Vulnerabilities in Apple Products
+Original Issue Date: December  21, 2026
+Severity Rating: High
+Software Affected
+Apple iPadOS and iOS versions prior to iOS 27.3 and
+iPadOS 27.3
+Apple iPadOS and iOS versions prior to iOS 26.7.4 and
+iPadOS 26.7.4
+macOS Golden Gate versions prior to 27.3
+macOS Sequoia versions prior to 15.8.4
+macOS Tahoe versions prior to 26.7.4
+tvOS versions prior to 27.3
+watchOS versions prior to 27.3
+visionOS versions prior to 27.3
+Xcode versions prior to 27.3
+Safari versions prior to 27.3
+Overview
+Multiple vulnerabilities in various Apple software components could allow a remote attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption and cause denial of service (DoS) conditions on the targeted system.
+Target Audience:
+Users of Apple devices including iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro.
+Risk Assessment:
+High risk of unauthorized access and system compromise.
+Impact Assessment:
+Potential for arbitrary code execution, sensitive data disclosure, and system instability.
+Description
+Apple provides security updates for its various operating systems and applications. These vulnerabilities exist in Apple AVD, Apple CarPlay, Apple HomeView, iPadOS, macOS (Golden Gate, Sequoia, and Tahoe), Apple TV 4K, Apple Watch, Apple Vision Pro, Xcode, and Safari due to improper input validation, authorization issues, access control weaknesses, integer overflows, race conditions, type confusion, and various memory safety issues including out-of-bounds reads/writes, use-after-free, and stack overflows.
+A remote attacker could exploit these vulnerabilities by sending a specially crafted request, persuading a victim to open a malicious file, or persuading a victim to visit a specially crafted webpage.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, elevate privileges, obtain sensitive information, bypass security restrictions, cause memory corruption, or cause denial of service (DoS) conditions on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://support.apple.com/en-us/150141
+https://support.apple.com/en-us/150142
+https://support.apple.com/en-us/150143
+https://support.apple.com/en-us/150144
+https://support.apple.com/en-us/150145
+https://support.apple.com/en-us/150146
+https://support.apple.com/en-us/150147
+https://support.apple.com/en-us/150148
+https://support.apple.com/en-us/150149
+https://support.apple.com/en-us/150150
+Vendor Information
+Apple
+https://support.apple.com/en-us/150141
+https://support.apple.com/en-us/150142
+https://support.apple.com/en-us/150143
+https://support.apple.com/en-us/150144
+https://support.apple.com/en-us/150145
+https://support.apple.com/en-us/150146
+https://support.apple.com/en-us/150147
+https://support.apple.com/en-us/150148
+https://support.apple.com/en-us/150149
+https://support.apple.com/en-us/150150
+CVE Name
+CVE-2026-112579
+CVE-2026-132383
+CVE-2026-132473
+CVE-2026-132556
+Note: For complete list of CVEs, workarounds and solutions, refer to the Apple security updates
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-21 17:13:58
