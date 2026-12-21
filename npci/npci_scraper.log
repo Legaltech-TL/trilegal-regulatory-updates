@@ -14419,3 +14419,53 @@ Call log:
 2026-12-21 10:12:43,412 | INFO | [media_coverage] 28-11 NBBL targets 1 billion monthly transactions
 2026-12-21 10:12:46,471 | INFO | Total entries collected: 14
 2026-12-21 10:12:46,484 | INFO | Added 9 new entries
+2026-12-21 18:27:40,499 | INFO | Opening NPCI page
+2026-12-21 18:27:43,445 | INFO | Attempting Press Releases scrape (2026)
+2026-12-21 18:27:43,461 | INFO | Press Releases 2026: 10 rows found
+2026-12-21 18:27:43,468 | INFO | [press_release] NPCI Announces Formation of NPCI Tech Solutions Limited (NTSL) as a Wholly Owned Subsidiary; Appoints Vishal Kanvaty as MD & CEO
+2026-12-21 18:27:46,520 | INFO | [press_release] BHIM Payments App enables users to open NPS account instantly with ‘Tatkal NPS’
+2026-12-21 18:27:49,539 | WARNING | No PDF or image asset captured
+2026-12-21 18:27:49,546 | INFO | [press_release] BHIM Payments App Partners with Goonj for ‘Meethi Diwali’ campaign, Supporting Education for Underprivileged Children Through Everyday Payments
+2026-12-21 18:27:52,572 | WARNING | No PDF or image asset captured
+2026-12-21 18:27:52,579 | INFO | [press_release] FAQs - Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions, Updated 15 October 2026
+2026-12-21 18:27:55,627 | INFO | [press_release] UPI MDR on Select Merchant Transactions Shall be Implemented Post Diwali
+2026-12-21 18:27:58,661 | INFO | [press_release] FAQs - Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions - Hindi
+2026-12-21 18:28:01,694 | INFO | [press_release] FAQs - Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions
+2026-12-21 18:28:04,727 | INFO | [press_release] NPCI Press Release - Hon’ble Union Minister Shri Nitin Gadkari Launches ‘OneTag’ to Enable NETC FASTag Portability at GFF 2026
+2026-12-21 18:28:07,761 | INFO | [press_release] NPCI Press Release - RBI Governor Unveils New UPI Capabilities at GFF 2026: AI-Powered Customer Support and Seamless Tap-and-Pay Experience
+2026-12-21 18:28:10,793 | INFO | [press_release] NPCI Press Release - NPCI launches Agentic AI platforms to streamline workflows, accelerate innovation and improve productivity at GFF 2026
+2026-12-21 18:28:13,820 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:13,820 | INFO | Switching Press Releases year to 2025
+2026-12-21 18:28:16,360 | INFO | Press Releases 2025: 10 rows found
+2026-12-21 18:28:16,366 | INFO | [press_release] NBSL Press release - BHIM Goes Live with UPI Circle Full Delegation, Enabling Authorised UPI Payments within set limits
+2026-12-21 18:28:19,386 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:19,393 | INFO | [press_release] NPCI Press Release - Media Statement - Update Regarding Cheque Truncation System (CTS) – Continuous Clearing
+2026-12-21 18:28:22,420 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:22,426 | INFO | [press_release] NPCI Press Release - RuPay JCB cardholders can now avail 25% cashback for in-store purchases* in Indonesia, Malaysia, Singapore, Japan and Philippines
+2026-12-21 18:28:25,460 | INFO | [press_release] NPCI Press Release - Media Statement Regarding Cheque Clearance
+2026-12-21 18:28:28,492 | INFO | [press_release] NPCI Press Release - RBI Governor unveils New Generation of Digital Payment Initiatives at GFF 2025
+2026-12-21 18:28:31,525 | INFO | [press_release] NPCI Press Release - RBI Deputy Governor Launches New Digital Payment Innovations at GFF 2025
+2026-12-21 18:28:34,553 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:34,559 | INFO | [press_release] NPCI Press Release - DFS Secretary Launches Initiatives to Simplify Digital Payment Experience at GFF 2025
+2026-12-21 18:28:37,586 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:37,592 | INFO | [press_release] NPCI Press release – NPCI and RBL Bank expand RuPay On-The-Go across All Bengaluru Metro Lines
+2026-12-21 18:28:40,619 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:40,625 | INFO | [press_release] NBSL Press release - BHIM, Bharat Ka Apna Payments App, Lights Up Diwali with a Touch Of Goodness, Empowering India’s Women Artisans
+2026-12-21 18:28:43,653 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:43,659 | INFO | [press_release] NBSL Press release - BHIM Payments App, Bharat Ka Apna Payments App Collaborates with Sony Entertainment Television to launch an exclusive ‘Golden Week’ in Kaun Banega Crorepati
+2026-12-21 18:28:46,685 | WARNING | No PDF or image asset captured
+2026-12-21 18:28:46,685 | INFO | Switching to Media Coverage tab
+2026-12-21 18:29:06,064 | INFO | Media Coverage: 7 rows found
+2026-12-21 18:29:06,069 | INFO | [media_coverage] 26-03 New Bhim 3.0 launched, allows users to split bills, track payments
+2026-12-21 18:29:09,090 | INFO | [media_coverage] 15-10 BHIM's monthly transactions triple between January and September
+2026-12-21 18:29:12,123 | INFO | [media_coverage] 18-11 CNBC TV18 - Bharat Connect for Business boosts digital payments among MSMEs, says NBBL’s CEO
+2026-12-21 18:29:15,150 | WARNING | No PDF or image asset captured
+2026-12-21 18:29:15,156 | INFO | [media_coverage] 26-11 UPI Circle to net new users BHIM chief
+2026-12-21 18:29:18,184 | WARNING | No PDF or image asset captured
+2026-12-21 18:29:18,191 | INFO | [media_coverage] 27-11 ETBFSI - NPCI’s Bharat Billpay aims to cover half of India’s households through digital, assisted channels: NBBL CEO Noopur Chaturvedi
+2026-12-21 18:29:21,216 | WARNING | No PDF or image asset captured
+2026-12-21 18:29:21,222 | INFO | [media_coverage] 28-11 Netbanking switch to provide better visibility into transactions: NBBL CEO
+2026-12-21 18:29:24,251 | WARNING | No PDF or image asset captured
+2026-12-21 18:29:24,257 | INFO | [media_coverage] 28-11 NBBL targets 1 billion monthly transactions
+2026-12-21 18:29:27,314 | INFO | Total entries collected: 13
+2026-12-21 18:29:27,322 | INFO | No new entries found
