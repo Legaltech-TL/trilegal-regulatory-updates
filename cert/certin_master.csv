@@ -23122,3 +23122,113 @@ Electronics Niketan
 6, CGO Complex, Lodhi Road,
 New Delhi - 110 003
 India",2026-12-21 17:13:58
+14506c1e589b199a,CERT-In Vulnerability Note  CIVN-2026-0626,"December 22, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0626,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0626
+Access Bypass Vulnerability in Linux Kernel
+Original Issue Date:December  22, 2026
+Severity Rating: CRITICAL
+Software Affected
+Linux kernel versions 2.6.15 and above; versions prior to 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, and 7.4-rc1.
+Overview
+A vulnerability has been reported in the Linux Kernel which could allow an attacker to bypass security restrictions on the targeted system.
+Target Audience:
+All organizations, system administrators, and users utilizing Linux-based systems.
+Risk Assessment:
+High risk of bypassing security restrictions and firewall rules, potentially resulting in unauthorized access to the targeted system.
+Impact Assessment:
+Potential for elevate privileges on the targeted system.
+Description
+Linux is an open-source operating system kernel used widely in various computing environments, including servers, desktops, and embedded systems.
+This vulnerability exists in the Linux kernel due to an integer truncation error in the netfilter component. A remote attacker could exploit this vulnerability by sending a specially crafted IPv6 packet to the targeted system.
+Successful exploitation of this vulnerability could allow an attacker to bypass security restrictions on the targeted system.
+Solution
+Apply appropriate updates as mentioned by the vendor:
+https://git.kernel.org/stable/c/150100520016209a46a0419edc41d1c94ebc7f66
+https://git.kernel.org/stable/c/2004d38294264f89495e09337cba1b1f5bd1db43
+https://git.kernel.org/stable/c/3468d5cb0cbfdc4b1bfa3d5e7ed8ed50c7ac9f5a
+https://git.kernel.org/stable/c/48d522b65fb0ce2bd54f8f5838d77b48afcf1f3e
+https://git.kernel.org/stable/c/55cd1d227de0caa8ab5e0440c2701d3b438d3fb6
+https://git.kernel.org/stable/c/6448b59ff3c83d9f4edc73c082eab7989ebe8e57
+https://git.kernel.org/stable/c/c540c1de02e9bc08a9880cee39a4757ef23365c9
+https://git.kernel.org/stable/c/c6168a32eb25ec8f35e894c3851b87a013fd5b42
+Vendor Information
+https://git.kernel.org/stable/c/150100520016209a46a0419edc41d1c94ebc7f66
+https://git.kernel.org/stable/c/2004d38294264f89495e09337cba1b1f5bd1db43
+https://git.kernel.org/stable/c/3468d5cb0cbfdc4b1bfa3d5e7ed8ed50c7ac9f5a
+https://git.kernel.org/stable/c/48d522b65fb0ce2bd54f8f5838d77b48afcf1f3e
+https://git.kernel.org/stable/c/55cd1d227de0caa8ab5e0440c2701d3b438d3fb6
+https://git.kernel.org/stable/c/6448b59ff3c83d9f4edc73c082eab7989ebe8e57
+https://git.kernel.org/stable/c/c540c1de02e9bc08a9880cee39a4757ef23365c9
+https://git.kernel.org/stable/c/c6168a32eb25ec8f35e894c3851b87a013fd5b42
+References
+https://access.redhat.com/security/cve/cve-2026-139281
+https://git.kernel.org/stable/c/150100520016209a46a0419edc41d1c94ebc7f66
+https://git.kernel.org/stable/c/2004d38294264f89495e09337cba1b1f5bd1db43
+https://git.kernel.org/stable/c/3468d5cb0cbfdc4b1bfa3d5e7ed8ed50c7ac9f5a
+https://git.kernel.org/stable/c/48d522b65fb0ce2bd54f8f5838d77b48afcf1f3e
+https://git.kernel.org/stable/c/55cd1d227de0caa8ab5e0440c2701d3b438d3fb6
+https://git.kernel.org/stable/c/6448b59ff3c83d9f4edc73c082eab7989ebe8e57
+https://git.kernel.org/stable/c/c540c1de02e9bc08a9880cee39a4757ef23365c9
+https://git.kernel.org/stable/c/c6168a32eb25ec8f35e894c3851b87a013fd5b42
+CVE Name
+CVE-2026-139281
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-22 15:19:02
+e4f7794c42d45f78,CERT-In Vulnerability Note  CIVN-2026-0625,"December 22, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0625,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0625
+Multiple Vulnerabilities in Cisco ASA and FTD Firewalls
+Original Issue Date:December  22, 2026
+Severity Rating: CRITICAL
+Software Affected
+Cisco Secure Firewall Adaptive Security Appliance (ASA) Software versions 9.18 and prior, 9.20, 9.22, 9.23, and 9.24.
+Cisco Secure Firewall Threat Defense (FTD) Software versions 7.0 and prior, 7.2, 7.4, 7.6, 7.7, 10.0, and 10.1.
+Overview
+Multiple vulnerabilities have been reported in Cisco products which could allow an attacker to execute arbitrary code, bypass authentication, hijack VPN session, and cause denial of service (DoS) conditions on the targeted system.
+Target Audience:
+All organizations and individuals using affected versions of Cisco Secure Firewall ASA and FTD Software.
+Risk Assessment:
+High risk of remote code execution, authentication bypass, and service disruption.
+Impact Assessment:
+Potential for remote code execution, hijacking of legitimate VPN login sessions, and denial of service.
+Description
+Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software are security appliances used for firewall and VPN services.
+These vulnerabilities exist in Cisco products due to heap based buffer overflow, improper restriction of security token assignment, insecure security identifier mechanism, and partial string comparison. An attacker could exploit these vulnerabilities by sending a specially crafted HTTP or manipulating VPN authentication request.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, bypass authentication, hijack VPN session, and cause denial of service (DoS) conditions on the targeted system.
+Solution
+Apply appropriate security updates and mitigations as recommended by the vendor.
+https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV
+https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+Vendor Information
+https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV
+https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+References
+https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV
+https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x
+CVE Name
+CVE-2026-131524
+CVE-2026-131525
+CVE-2026-131526
+CVE-2026-131527
+CVE-2026-131529
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-22 15:19:02
