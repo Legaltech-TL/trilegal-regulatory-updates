@@ -14505,3 +14505,25 @@ Call log:
 2026-12-22 09:55:16,307 | INFO | [media_coverage] 28-11 NBBL targets 1 billion monthly transactions
 2026-12-22 09:55:19,363 | INFO | Total entries collected: 27
 2026-12-22 09:55:19,374 | INFO | No new entries found
+2026-12-22 16:22:58,539 | INFO | Opening NPCI page
+2026-12-22 16:23:01,196 | INFO | Attempting Press Releases scrape (2026)
+2026-12-22 16:23:01,211 | INFO | Press Releases 2026: 10 rows found
+2026-12-22 16:23:01,218 | INFO | [press_release] NPCI Announces Formation of NPCI Tech Solutions Limited (NTSL) as a Wholly Owned Subsidiary; Appoints Vishal Kanvaty as MD & CEO
+2026-12-22 16:23:04,258 | INFO | [press_release] BHIM Payments App enables users to open NPS account instantly with ‘Tatkal NPS’
+2026-12-22 16:23:07,282 | INFO | [press_release] BHIM Payments App Partners with Goonj for ‘Meethi Diwali’ campaign, Supporting Education for Underprivileged Children Through Everyday Payments
+2026-12-22 16:23:10,317 | INFO | [press_release] FAQs - Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions, Updated 15 October 2026
+2026-12-22 16:23:13,368 | INFO | [press_release] UPI MDR on Select Merchant Transactions Shall be Implemented Post Diwali
+2026-12-22 16:23:16,400 | INFO | [press_release] FAQs - Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions - Hindi
+2026-12-22 16:23:19,431 | INFO | [press_release] FAQs - Merchant Discount Rate (MDR) on Select UPI (P2M) Transactions
+2026-12-22 16:23:22,465 | INFO | [press_release] NPCI Press Release - Hon’ble Union Minister Shri Nitin Gadkari Launches ‘OneTag’ to Enable NETC FASTag Portability at GFF 2026
+2026-12-22 16:23:25,498 | INFO | [press_release] NPCI Press Release - RBI Governor Unveils New UPI Capabilities at GFF 2026: AI-Powered Customer Support and Seamless Tap-and-Pay Experience
+2026-12-22 16:23:28,543 | INFO | [press_release] NPCI Press Release - NPCI launches Agentic AI platforms to streamline workflows, accelerate innovation and improve productivity at GFF 2026
+2026-12-22 16:23:31,576 | INFO | Switching Press Releases year to 2025
+2026-12-22 16:24:04,129 | WARNING | Press Releases 2025 failed: Page.wait_for_selector: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("li.circulars-cell-container div.circulars-cell p") to be visible
+
+2026-12-22 16:24:04,129 | INFO | Switching to Media Coverage tab
+2026-12-22 16:24:34,158 | WARNING | Media Coverage tab not available
+2026-12-22 16:24:34,244 | INFO | Total entries collected: 10
+2026-12-22 16:24:34,260 | INFO | No new entries found
