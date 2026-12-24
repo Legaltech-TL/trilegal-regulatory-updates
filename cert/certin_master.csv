@@ -23233,3 +23233,76 @@ Electronics Niketan
 New Delhi - 110 003
 India",2026-12-22 15:19:02
 54a44aeb73a8755e,CERT-In Vulnerability Note  CIVN-2026-0627,"December 24, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0627,Latest Security Alert,,2026-12-24 11:28:37
+7538a8328a15686e,CERT-In Vulnerability Note  CIVN-2026-0630,"December 24, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0630,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0630
+Multiple Vulnerabilities in GitLab Community Edition (CE) and Enterprise Edition (EE)
+Original Issue Date:December  24, 2026
+Severity Rating: HIGH
+Software Affected
+GitLab Community Edition (CE) & GitLab Enterprise Edition (EE)
+Versions prior to 19.4.12, 19.5.10 and 19.6.3
+Overview
+Multiple vulnerabilities have been reported in GitLab Community Edition (CE) and Enterprise Edition (EE), which could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.
+Target Audience:
+Individuals and organizations using affected versions of GitLab Community Edition (CE) and Enterprise Edition (EE).
+Risk Assessment:
+High risk of unauthorized access and security bypass.
+Impact Assessment:
+Potential for data disclosure, unauthorized code execution, and service disruption.
+Description
+GitLab Community Edition (CE) and Enterprise Edition (EE) are DevOps platforms used for source-code management, version control, and CI/CD operations.
+These vulnerabilities exist in GitLab CE and EE due to improper authorization, improper authentication, insufficient input validation and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.
+Successful exploitation could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.
+Solution
+Users are advised to apply appropriate updates as mentioned:
+https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
+Vendor Information
+GitLab
+https://about.gitlab.com/
+References
+https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-3-released/
+CVE Name
+CVE-2026-109113
+CVE-2026-137111
+CVE-2026-137112
+CVE-2026-1006
+CVE-2026-13349
+CVE-2026-100167
+CVE-2026-144707
+CVE-2026-92884
+CVE-2026-137740
+CVE-2026-141365
+CVE-2026-145260
+CVE-2026-141181
+CVE-2026-110942
+CVE-2026-135063
+CVE-2026-107339
+CVE-2026-146781
+CVE-2026-108294
+CVE-2026-102431
+CVE-2026-140331
+CVE-2026-18735
+CVE-2026-102494
+CVE-2026-137125
+CVE-2026-137811
+CVE-2026-108091
+CVE-2026-19227
+CVE-2026-104903
+CVE-2026-103689
+CVE-2026-144987
+CVE-2026-144986
+CVE-2026-139868
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-24 15:07:15
+ade2bd548ea24168,CERT-In Vulnerability Note  CIVN-2026-0629,"December 24, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629,Latest Security Alert,,2026-12-24 15:07:15
+c973c5b5b509e8a3,CERT-In Vulnerability Note  CIVN-2026-0628,"December 24, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0628,Latest Security Alert,,2026-12-24 15:07:15

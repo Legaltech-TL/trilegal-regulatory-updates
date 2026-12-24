@@ -1,11 +1,29 @@
 [
   {
-    "id":"54a44aeb73a8755e",
-    "title":"CERT-In Vulnerability Note  CIVN-2026-0627",
+    "id":"7538a8328a15686e",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0630",
     "date":"December 24, 2026",
-    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0627",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0630",
+    "category":"Latest Security Alert",
+    "content":"CERT-In Vulnerability Note \n                                                                      CIVN-2026-0630\nMultiple Vulnerabilities in GitLab Community Edition (CE) and Enterprise Edition (EE)\nOriginal Issue Date:December  24, 2026\nSeverity Rating: HIGH\nSoftware Affected\nGitLab Community Edition (CE) & GitLab Enterprise Edition (EE)\nVersions prior to 19.4.12, 19.5.10 and 19.6.3\nOverview\nMultiple vulnerabilities have been reported in GitLab Community Edition (CE) and Enterprise Edition (EE), which could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.\nTarget Audience:\nIndividuals and organizations using affected versions of GitLab Community Edition (CE) and Enterprise Edition (EE).\nRisk Assessment:\nHigh risk of unauthorized access and security bypass.\nImpact Assessment:\nPotential for data disclosure, unauthorized code execution, and service disruption.\nDescription\nGitLab Community Edition (CE) and Enterprise Edition (EE) are DevOps platforms used for source-code management, version control, and CI\/CD operations.\nThese vulnerabilities exist in GitLab CE and EE due to improper authorization, improper authentication, insufficient input validation and other security weaknesses. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.\nSuccessful exploitation could allow an attacker to bypass security restrictions, access sensitive information, perform cross-site scripting (XSS) attacks, or cause denial of service (DoS) conditions on the targeted system.\nSolution\nUsers are advised to apply appropriate updates as mentioned:\nhttps:\/\/docs.gitlab.com\/releases\/patches\/patch-release-gitlab-19-6-3-released\/\nVendor Information\nGitLab\nhttps:\/\/about.gitlab.com\/\nReferences\nhttps:\/\/docs.gitlab.com\/releases\/patches\/patch-release-gitlab-19-6-3-released\/\nCVE Name\nCVE-2026-109113\nCVE-2026-137111\nCVE-2026-137112\nCVE-2026-1006\nCVE-2026-13349\nCVE-2026-100167\nCVE-2026-144707\nCVE-2026-92884\nCVE-2026-137740\nCVE-2026-141365\nCVE-2026-145260\nCVE-2026-141181\nCVE-2026-110942\nCVE-2026-135063\nCVE-2026-107339\nCVE-2026-146781\nCVE-2026-108294\nCVE-2026-102431\nCVE-2026-140331\nCVE-2026-18735\nCVE-2026-102494\nCVE-2026-137125\nCVE-2026-137811\nCVE-2026-108091\nCVE-2026-19227\nCVE-2026-104903\nCVE-2026-103689\nCVE-2026-144987\nCVE-2026-144986\nCVE-2026-139868\nDisclaimer\nThe information provided herein is on \"as is\" basis, without warranty of any kind.\nContact Information\nEmail: info@cert-in.org.in  Phone: +91-11-22902657\nPostal address\nIndian Computer Emergency Response Team (CERT-In)\nMinistry of Electronics and Information Technology\nGovernment of India\nElectronics Niketan\n6, CGO Complex, Lodhi Road,\nNew Delhi - 110 003\nIndia",
+    "scraped_at":"2026-12-24 15:07:15"
+  },
+  {
+    "id":"ade2bd548ea24168",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0629",
+    "date":"December 24, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629",
     "category":"Latest Security Alert",
     "content":"",
-    "scraped_at":"2026-12-24 11:28:37"
+    "scraped_at":"2026-12-24 15:07:15"
+  },
+  {
+    "id":"c973c5b5b509e8a3",
+    "title":"CERT-In Vulnerability Note  CIVN-2026-0628",
+    "date":"December 24, 2026",
+    "link":"https:\/\/www.cert-in.org.in\/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0628",
+    "category":"Latest Security Alert",
+    "content":"",
+    "scraped_at":"2026-12-24 15:07:15"
   }
 ]
