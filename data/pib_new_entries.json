@@ -1,1 +1,398 @@
-[]
+[
+  {
+    "id": "2354503",
+    "ministry": "Vice President's Secretariat",
+    "title": "Vice President C. P. Radhakrishnan to Visit Karnataka, Keralam, Tamil Nadu and Andaman & Nicobar Islands from December 25 to 27",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354503",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:41:42.222974"
+  },
+  {
+    "id": "2354484",
+    "ministry": "Prime Minister's Office",
+    "title": "Prime Minister shares an article highlighting India's digital governance journey and citizen-centric reforms",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354484",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:41:45.589829"
+  },
+  {
+    "id": "2354480",
+    "ministry": "Prime Minister's Office",
+    "title": "Prime Minister shares an article highlighting how India's growing integration with global markets is opening new opportunities for manufacturers, exporters and businesses",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354480",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:41:48.916460"
+  },
+  {
+    "id": "2354351",
+    "ministry": "Prime Minister's Office",
+    "title": "​ Prime Minister shares a Sanskrit Subhashitam inspiring truth, simplicity, and righteousness for societal welfare",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354351",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:41:53.245825"
+  },
+  {
+    "id": "2354541",
+    "ministry": "Department of Space",
+    "title": "PARLIAMENT QUESTION: PUBLIC-PRIVATE PARTNERSHIP IN NATIONAL SPACE ECOSYSTEM",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354541",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:41:55.040107"
+  },
+  {
+    "id": "2354540",
+    "ministry": "Department of Space",
+    "title": "PARLIAMENT QUESTION: PARTICIPATION OF PRIVATE COMPANIES IN SPACE SECTOR",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354540",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:41:56.803021"
+  },
+  {
+    "id": "2354551",
+    "ministry": "Department of Atomic Energy",
+    "title": "PARLIAMENT QUESTION: NUCLEAR ENERGY REACTORS",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354551",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:41:59.657541"
+  },
+  {
+    "id": "2354549",
+    "ministry": "Department of Atomic Energy",
+    "title": "PARLIAMENT QUESTION: BHARAT SMALL REACTORS FOR CAPTIVE INDUSTRIAL POWER",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354549",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:02.595199"
+  },
+  {
+    "id": "2354547",
+    "ministry": "Department of Atomic Energy",
+    "title": "PARLIAMENT QUESTION: EXPANSION OF ATOMIC RESEARCH AND NUCLEAR TECHNOLOGY INFRASTRUCTURE IN HYDERABAD",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354547",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:04.478774"
+  },
+  {
+    "id": "2354545",
+    "ministry": "Department of Atomic Energy",
+    "title": "PARLIAMENT QUESTION: EXPANSION OF NUCLEAR POWER GENERATION CAPACITY IN MAHARASHTRA",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354545",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:06.261177"
+  },
+  {
+    "id": "2354543",
+    "ministry": "Department of Atomic Energy",
+    "title": "PARLIAMENT QUESTION: PRIVATE PARTICIPATION IN THE NUCLEAR ENERGY SECTOR",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354543",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:07.992545"
+  },
+  {
+    "id": "2354347",
+    "ministry": "Ministry of Coal",
+    "title": "Coal Stocks at Thermal Power Plants Rise to 25.87 MT as Coal Supply to the Power Sector Touches 512 Rakes per Day",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354347",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:12.481880"
+  },
+  {
+    "id": "2354500",
+    "ministry": "Ministry of Defence",
+    "title": "MAROON BERET CEREMONIAL PARADE MARKS PASSING OUT OF GARUD SPECIAL FORCES OPERATORS",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354500",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:15.523789"
+  },
+  {
+    "id": "2354537",
+    "ministry": "Ministry of Earth Sciences",
+    "title": "PARLIAMENT QUESTION: STATUS OF DEEP OCEAN MISSION",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354537",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:17.228997"
+  },
+  {
+    "id": "2354536",
+    "ministry": "Ministry of Earth Sciences",
+    "title": "PARLIAMENT QUESTION: Installation and expansion of weather monitoring infrastructure in cities",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354536",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:18.946403"
+  },
+  {
+    "id": "2354535",
+    "ministry": "Ministry of Earth Sciences",
+    "title": "PARLIAMENT QUESTION: Global partnerships in the field of Earth Sciences",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354535",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:20.930320"
+  },
+  {
+    "id": "2354534",
+    "ministry": "Ministry of Earth Sciences",
+    "title": "PARLIAMENT QUESTION: LATERAL ENTRY IN IMD",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354534",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:24.047666"
+  },
+  {
+    "id": "2354532",
+    "ministry": "Ministry of Earth Sciences",
+    "title": "PARLIAMENT QUESTION: CYCLONE WARNING AND MARINE WEATHER SERVICES",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354532",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:27.446512"
+  },
+  {
+    "id": "2354495",
+    "ministry": "Ministry of Education",
+    "title": "Year-End Review 2026 - Department of Higher Education, Union Ministry of Education",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354495",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:30.439919"
+  },
+  {
+    "id": "2354355",
+    "ministry": "Ministry of Housing & Urban Affairs",
+    "title": "Shri Tokhan Sahu reviews progress of flagship urban missions in five Union Territories; calls for saturation of schemes and timely project completion",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354355",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:33.421948"
+  },
+  {
+    "id": "2354555",
+    "ministry": "Ministry of Jal Shakti",
+    "title": "UNIVERSAL COVERAGE UNDER JAL JEEVAN MISSION",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354555",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:35.137222"
+  },
+  {
+    "id": "2354405",
+    "ministry": "Ministry of Labour & Employment",
+    "title": "AMNESTY SCHEME, 2026 FOR PROVIDENT FUND TRUSTS EXTENDED BY SIX MONTHS",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354405",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:36.844578"
+  },
+  {
+    "id": "2354565",
+    "ministry": "Ministry of Law and Justice",
+    "title": "FUNCTIONING AND COVERAGE OF FAST TRACK AND POCSO COURTS",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354565",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:38.549018"
+  },
+  {
+    "id": "2354567",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "PMEGP exceeds 15th Finance Commission targets; Supports 4.03 lakh Micro Enterprises and Generates employment for 36.33 lakh persons",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354567",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:41.319614"
+  },
+  {
+    "id": "2354441",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "CREDIT ACCESS AND FINANCIAL SUPPORT FOR MSMEs",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354441",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:44.611190"
+  },
+  {
+    "id": "2354440",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "TRADE RECEIVABLES DISCOUNTING SYSTEM",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354440",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:47.805511"
+  },
+  {
+    "id": "2354439",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "ESTABLISHMENT OF LOW INTEREST LOAN SCHEME",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354439",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:49.783244"
+  },
+  {
+    "id": "2354438",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "PRADHAN MANTRI VISHWAKARMA YOJANA",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354438",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:53.235792"
+  },
+  {
+    "id": "2354437",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "EMPOWERING MSMEs THROUGH SPECIFIC INITIATIVES",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354437",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:56.244840"
+  },
+  {
+    "id": "2354434",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "CREDIT CARD FACILITY FOR MICRO ENTERPRISES",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354434",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:42:59.038781"
+  },
+  {
+    "id": "2354431",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "TECHNOLOGY UPGRADATION UNDER RAMP PROGRAMME",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354431",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:02.241604"
+  },
+  {
+    "id": "2354429",
+    "ministry": "Ministry of Micro,Small & Medium Enterprises",
+    "title": "SCHEMES FOR ENTREPRENEURSHIP AND FINANCIAL ASSISTANCE",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354429",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:05.729917"
+  },
+  {
+    "id": "2354384",
+    "ministry": "Ministry of Railways",
+    "title": "Rail Journeys Become Safer as Tech Reforms Like Signalling Improvements, Track Renewal and Preventive Maintenance Bring Results",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354384",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:08.900501"
+  },
+  {
+    "id": "2354557",
+    "ministry": "Ministry of Rural Development",
+    "title": "Union Minister of Agriculture & Farmers Welfare and Rural Development Shivraj Singh Chouhan to Visit Telangana on 25 December",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354557",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:10.650886"
+  },
+  {
+    "id": "2354417",
+    "ministry": "Ministry of Rural Development",
+    "title": "India and Trinidad and Tobago Explore Technical Cooperation in Geospatial Technologies and Land Governance",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354417",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:13.733920"
+  },
+  {
+    "id": "2354524",
+    "ministry": "Ministry of Science & Technology",
+    "title": "PARLIAMENT QUESTION: STRENGTHENING INDIGENOUS ONCOLOGY RESEARCH",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354524",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:16.995693"
+  },
+  {
+    "id": "2354523",
+    "ministry": "Ministry of Science & Technology",
+    "title": "PARLIAMENT QUESTION: BIOE3 POLICY AND STATUS OF BIOECONOMY IN THE COUNTRY",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354523",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:20.419495"
+  },
+  {
+    "id": "2354510",
+    "ministry": "Ministry of Science & Technology",
+    "title": "CSIR-HRDC, Ghaziabad organises training program on ISO/IEC 17025:2017 and Evaluation of Uncertainty in Measurements",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354510",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:23.737056"
+  },
+  {
+    "id": "2354564",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "title": "From Financial Constraints to Professional Success",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354564",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:27.527463"
+  },
+  {
+    "id": "2354538",
+    "ministry": "Ministry of Social Justice & Empowerment",
+    "title": "MoSJE Highlights Compensation to Families of Deceased Sanitation Workers and Safety Measures under NAMASTE Scheme",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354538",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:29.235433"
+  },
+  {
+    "id": "2354505",
+    "ministry": "Ministry of Tourism",
+    "title": "DEVELOPMENT OF TOURISM INFRASTRUCTURE",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354505",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:32.943869"
+  },
+  {
+    "id": "2354566",
+    "ministry": "PIB Backgrounder",
+    "title": "Yuva Shakti in 2026",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354566",
+    "date": null,
+    "content": "Share\n←\nPrevious Release\nNext Release\n→",
+    "scraped_at": "2026-12-24T09:43:34.645212"
+  },
+  {
+    "id": "2354486",
+    "ministry": "PIB Backgrounder",
+    "title": "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354486",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:36.378458"
+  },
+  {
+    "id": "2354373",
+    "ministry": "National Human Rights Commission",
+    "title": "NHRC, India takes suo motu cognizance of the reported negligence of MCD and other authorities found in a magisterial enquiry into a fire incident claiming nine lives in Delhi in May 2026",
+    "detail_page": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2354373",
+    "date": null,
+    "content": "Share\n←\nपिछली विज्ञप्ति\nअगली विज्ञप्ति\n→",
+    "scraped_at": "2026-12-24T09:43:39.794970"
+  }
+]
