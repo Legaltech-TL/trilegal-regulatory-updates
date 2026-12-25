@@ -1,5 +1,22 @@
 {
-  "generated_at": "2026-12-24T16:10:46.850799",
-  "count": 0,
-  "items": []
+  "generated_at": "2026-12-25T09:39:16.521241",
+  "count": 2,
+  "items": [
+    {
+      "id": "5e063c00982e8e52",
+      "title": "Voting Policy on assets held...",
+      "publish_date": "",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/154008/PFRDA+Circular-Voting+Policy+on+assets+held+by+NPS+Trust.pdf",
+      "category": "CIRCULAR",
+      "scraped_at": "12/25/2026"
+    },
+    {
+      "id": "17cd100df107dac2",
+      "title": "Voting Policy on assets held by NPS Trust\nNPS Trust Pension Fund\nRef: PFRDA/2026/57/REG-PF/13\nIssue Date: 24-12-2026",
+      "publish_date": "12/24/2026",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/154008/PFRDA+Circular-Voting+Policy+on+assets+held+by+NPS+Trust.pdf",
+      "category": "CIRCULAR",
+      "scraped_at": "12/25/2026"
+    }
+  ]
 }
