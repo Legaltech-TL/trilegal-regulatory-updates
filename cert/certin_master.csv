@@ -23306,3 +23306,204 @@ New Delhi - 110 003
 India",2026-12-24 15:07:15
 ade2bd548ea24168,CERT-In Vulnerability Note  CIVN-2026-0629,"December 24, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0629,Latest Security Alert,,2026-12-24 15:07:15
 c973c5b5b509e8a3,CERT-In Vulnerability Note  CIVN-2026-0628,"December 24, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0628,Latest Security Alert,,2026-12-24 15:07:15
+37853aed43788057,CERT-In Vulnerability Note  CIVN-2026-0633,"December 28, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0633,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0633
+Multiple Vulnerabilities in ServiceNow AI Platform
+Original Issue Date:December  28, 2026
+Severity Rating: CRITICAL
+Software Affected
+ServiceNow AI Platform Zurich versions prior to Patch 12 W46, Patch 12m W46, Patch 12a W46, Patch 12b W46, and Patch 13 W46
+ServiceNow AI Platform Australia versions prior to Patch 5a W46, Patch 5b W46, Patch 5c, Patch 6 W46, Patch 6m W46, Patch 7 W46, Patch 7m W46, Patch 8 W46, Patch 8m, and Patch 9
+ServiceNow AI Platform Brazil versions prior to Patch 2 W46, Patch 2m, and Patch 3
+Overview
+Multiple vulnerabilities have been reported in ServiceNow AI Platform which could allow a remote attacker to execute arbitrary code, gain unauthorized access, or perform cross-site scripting (XSS) attacks on the targeted system.
+Target Audience:
+All end-user organizations and individuals using ServiceNow AI Platform.
+Risk Assessment:
+High risk of unauthorized access, execution of arbitrary code, cross-site scripting (XSS) attacks and denial-of-service conditions.
+Impact Assessment:
+Potential for complete system compromise, Potential for complete system compromise, unauthorized data modification, unauthorized access and sandbox escape.
+Description
+These vulnerabilities exist in ServiceNow AI Platform due to sandbox escape, improper access control, and cross-site scripting. A remote attacker could exploit these vulnerabilities by sending a specially crafted request to the targeted system.
+Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary code, gain unauthorized access, or perform cross-site scripting (XSS) attacks on the targeted system.
+Note: This vulnerability (CVE-2026-138442) is being actively exploited in the wild. Users are advised to apply patches immediately.
+Solution
+Apply the security updates released by ServiceNow:
+https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765
+Vendor Information
+ServiceNow
+https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765
+References
+ServiceNow
+https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765
+CVE Name
+CVE-2026-138442
+CVE-2026-133518
+CVE-2026-129922
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-28 13:04:20
+e53e3c84edb30f83,CERT-In Vulnerability Note  CIVN-2026-0632,"December 28, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0632,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0632
+Multiple Vulnerabilities in Apple iOS and iPadOS
+Original Issue Date:December  28, 2026
+Severity Rating: HIGH
+Software Affected
+Apple iOS and iPadOS versions prior to 27.3.1
+iOS and iPadOS Versions prior to 27.3.1
+iPadOS Versions prior to 26.7.5
+iOS and iPadOS Versions prior to 18.7.13
+iPadOS Versions prior to 17.7.12
+macOS Golden Gate Versions prior to 27.3.1
+macOS Tahoe Versions prior to 26.7.5
+macOS Sequoia Versions prior to 15.8.5
+macOS Sonoma Versions prior to 14.8.10
+tvOS Versions prior to 27.3.1
+watchOS Versions prior to 27.3.1
+watchOS Versions prior to 26.6.2
+visionOS Versions prior to 27.3.1
+Safari Versions prior to 27.3.1
+HomeView Software Versions prior to 27.3.1
+HomePod Software Versions prior to 27.3.1
+Overview
+Multiple vulnerabilities have been reported in Apple Products that could allow attackers to intercept network traffic, execute arbitrary code or disclose sensitive information
+Target Audience:
+All end-user organizations and individuals using Apple products.
+Risk Assessment:
+High risk of arbitrary code execution, network traffic interception and sensitive information disclosure.
+Impact Assessment:
+Potential for device compromise.
+Description
+iOS, iPadOS, and macOS are operating systems developed by Apple Inc. to run iPhones, iPads, and Mac computers respectively.
+These vulnerabilities exist in Apple Products due to improper certificate validation, insecure processing of SQLite databases and inadequate state management in WebKit. Successful exploitation could allow attackers to intercept network traffic, execute arbitrary code or disclose sensitive information.
+CVE-2026-145459
+: This vulnerability exists in the MobileBackup component of Apple iOS and iPadOS due to improper handling of SQLite databases. An attacker could exploit this vulnerability by processing a specially crafted SQLite database, potentially resulting in arbitrary code execution.
+Note: This vulnerability is being exploited in the wild. Users are advised to apply patches immediately.
+Solution
+Apply appropriate security updates as mentioned in the Apple Security Updates
+https://support.apple.com/en-us/150281
+Vendor Information
+Apple
+https://support.apple.com/en-us/150281
+https://support.apple.com/en-in/150282
+https://support.apple.com/en-in/150283
+https://support.apple.com/en-in/150284
+https://support.apple.com/en-in/150285
+https://support.apple.com/en-in/150286
+https://support.apple.com/en-in/150287
+https://support.apple.com/en-in/150288
+https://support.apple.com/en-in/150289
+https://support.apple.com/en-in/150290
+https://support.apple.com/en-in/150291
+https://support.apple.com/en-in/150292
+https://support.apple.com/en-in/150293
+https://support.apple.com/en-in/150294
+https://support.apple.com/en-in/150298
+References
+https://support.apple.com/en-in/150290
+https://support.apple.com/en-us/150281
+https://support.apple.com/en-in/150282
+https://support.apple.com/en-in/150283
+https://support.apple.com/en-in/150284
+https://support.apple.com/en-in/150285
+https://support.apple.com/en-in/150286
+https://support.apple.com/en-in/150287
+https://support.apple.com/en-in/150288
+https://support.apple.com/en-in/150289
+https://support.apple.com/en-in/150291
+https://support.apple.com/en-in/150292
+https://support.apple.com/en-in/150293
+https://support.apple.com/en-in/150294
+https://support.apple.com/en-in/150298
+CVE Name
+CVE-2026-114015
+CVE-2026-145459
+CVE-2026-145443
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in
+Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-28 13:04:20
+6348b9d35afa07ef,CERT-In Vulnerability Note  CIVN-2026-0631,"December 28, 2026",https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES01&VLCODE=CIVN-2026-0631,Latest Security Alert,"CERT-In Vulnerability Note 
+                                                                      CIVN-2026-0631
+Multiple Vulnerabilities in Apache Tomcat
+Original Issue Date:December  28, 2026
+Severity Rating: CRITICAL
+Software Affected
+Apache Tomcat 11.0.x versions 11.0.29 and prior
+Apache Tomcat 10.1.x versions 10.1.62 and prior
+Apache Tomcat 9.0.x versions 9.0.124 and prior
+Apache Tomcat 8.5.x versions 8.5.100 and prior
+Apache Tomcat 7.0.x versions 7.0.109 and prior
+Overview
+Multiple vulnerabilities have been reported in Apache Tomcat which could allow a remote attacker to bypass authentication, gain unauthorized access to cluster resources, perform request smuggling attacks, disclose sensitive information and cause denial of service (DoS) conditions on the targeted system.
+Target Audience:
+All organizations and individuals using affected versions of Apache Tomcat.
+Risk Assessment:
+High risk of unauthorized access, manipulation of requests and cluster communications, information disclosure and disruption of services.
+Impact Assessment:
+Potential for compromise of confidentiality, integrity and availability of affected systems.
+Description
+Apache Tomcat is an open-source web server and servlet container used to deploy Java-based web applications.
+Multiple vulnerabilities have been reported in Apache Tomcat due to inadequate message integrity verification, improper authentication during key exchange, memory and resource leaks, incorrect object recycling and reuse, inconsistent request interpretation, buffer under-read and uncontrolled resource consumption.
+Successful exploitation of these vulnerabilities could allow a remote attacker to bypass cluster authentication, gain unauthorized access to cluster resources, manipulate cluster communications, perform request smuggling attacks, cause requests and responses to be incorrectly associated with different users, disclose sensitive information and cause denial of service (DoS) conditions on the targeted system.
+Solution
+Apply appropriate fixes as mentioned in the Apache Tomcat Security Updates:
+https://tomcat.apache.org/security-11.html
+https://tomcat.apache.org/security-10.html
+https://tomcat.apache.org/security-9.html
+Users of end-of-life versions are advised to migrate to a supported and updated version of Apache Tomcat.
+Vendor Information
+Apache Tomcat
+https://tomcat.apache.org/
+References
+https://lists.apache.org/thread.html/qgqsmm0hrdg9mlz15mw934r7db201py8
+https://lists.apache.org/thread.html/7tz0h068kck2brfmjf8zlhwcxnoyp16y
+https://lists.apache.org/thread.html/bjbjxfxwvkmxo5x6yctn3234x6bnkwpk
+https://lists.apache.org/thread.html/gwthv2l8fj3k6d47nxyyqvpsscstxhch
+https://lists.apache.org/thread.html/hlkg9dzkl2vj8tjlcm7c61bykpfk77r2
+https://lists.apache.org/thread.html/y54j4rdgj7gknsz5jh8r9kkjc758vyqd
+https://lists.apache.org/thread.html/m3zfvg73h3s9sofy50mgzrm7kk0jtyld
+https://lists.apache.org/thread.html/ds5j824dswo71f7cqcwjy9ydrtd4hc02
+https://lists.apache.org/thread.html/b53dmjwf81667pw1r27zxx8s6hw71bdn
+https://lists.apache.org/thread.html/fxp0qgv78d2ww3xj7l9ynjjycycx7s0y
+CVE Name
+CVE-2026-140028
+CVE-2026-137918
+CVE-2026-137115
+CVE-2026-136989
+CVE-2026-135329
+CVE-2026-135281
+CVE-2026-135103
+CVE-2026-133868
+CVE-2026-133325
+CVE-2026-132614
+Disclaimer
+The information provided herein is on ""as is"" basis, without warranty of any kind.
+Contact Information
+Email: info@cert-in.org.in  Phone: +91-11-22902657
+Postal address
+Indian Computer Emergency Response Team (CERT-In)
+Ministry of Electronics and Information Technology
+Government of India
+Electronics Niketan
+6, CGO Complex, Lodhi Road,
+New Delhi - 110 003
+India",2026-12-28 13:04:20
