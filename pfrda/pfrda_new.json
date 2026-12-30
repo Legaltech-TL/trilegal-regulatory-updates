@@ -1,5 +1,38 @@
 {
-  "generated_at": "2026-12-29T16:59:37.531026",
-  "count": 0,
-  "items": []
+  "generated_at": "2026-12-30T10:03:20.692882",
+  "count": 4,
+  "items": [
+    {
+      "id": "67e2689f14a233c5",
+      "title": "Annual Report (2025-26) (English)",
+      "publish_date": "",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/146225/Annual+Report+2025-26+%28English%29.pdf",
+      "category": "CIRCULAR",
+      "scraped_at": "12/30/2026"
+    },
+    {
+      "id": "96ff0fab5fe39fa0",
+      "title": "Annual Report (2025-26) (Hindi)",
+      "publish_date": "",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/146225/Annual+Report+2025-26+%28Hindi%29.pdf",
+      "category": "CIRCULAR",
+      "scraped_at": "12/30/2026"
+    },
+    {
+      "id": "c1785abec866c3d7",
+      "title": "Cancellation of Certificate of Registration...",
+      "publish_date": "",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/312101/Public+Notice_29.12.2026_sd.pdf",
+      "category": "CIRCULAR",
+      "scraped_at": "12/30/2026"
+    },
+    {
+      "id": "ae49400c719abd01",
+      "title": "Cancellation of Certificate of Registration due to winding up of M/s PAYTM PAYMENTS BANK LIMITED as Point of Presence for Atal Pension Yojana - reg\nNotice\nIssue Date: 29-12-2026",
+      "publish_date": "12/29/2026",
+      "pdf_url": "https://www.pfrda.org.in/documents/33652/312101/Public+Notice_29.12.2026_sd.pdf",
+      "category": "NOTICE",
+      "scraped_at": "12/30/2026"
+    }
+  ]
 }
