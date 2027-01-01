@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "afd35a3a298dd12985685db19b10403881934df2",
+    "date": "Jan 01, 2027",
+    "title": "Removal of Additional Disclosure Framework",
+    "link": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+    "pdf_link": "https://www.sebi.gov.in/pdf/guidelines-of-data-sharing-final.pdf",
+    "pdf_filename": "Circular_Removal of Additional Disclosure Framework.pdf",
+    "pdf_downloaded": "no",
+    "created_at": "2027-01-01T18:28:09.380042Z",
+    "source_commit": "f0b1eac551e9690785ad8353a96458fe1138aa3e",
+    "category": "Circular",
+    "error": ""
+  }
+]
